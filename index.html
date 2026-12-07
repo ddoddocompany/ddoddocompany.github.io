@@ -39,4 +39,494 @@
       z-index: 100;
     }
     .nav-container {
-      max-width: 1120
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.2rem;
+      color: var(--text-main);
+      letter-spacing: -0.02em;
+    }
+    .pixel-logo {
+      display: grid;
+      grid-template-columns: repeat(3, 6px);
+      grid-template-rows: repeat(3, 6px);
+      gap: 2px;
+    }
+    .pixel-logo span { border-radius: 1px; }
+    .p1 { background: transparent; }
+    .p2 { background: #5eead4; }
+    .p3 { background: var(--mint); }
+    .p4 { background: var(--mint); }
+    .p5 { background: var(--teal); }
+    .p6 { background: transparent; }
+    .p7 { background: var(--teal); }
+    .p8 { background: var(--teal-dark); }
+    .p9 { background: var(--mint); }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+    .nav-links a:hover { color: var(--teal); }
+
+    /* 히어로 섹션 */
+    .hero {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 72px 24px 48px;
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--bg-soft-mint);
+      color: var(--teal-dark);
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+      border: 1px solid var(--mint-border);
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 4vw, 2.9rem);
+      font-weight: 800;
+      line-height: 1.25;
+      margin-bottom: 16px;
+      background: linear-gradient(135deg, #0f172a 35%, var(--teal) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero p {
+      max-width: 620px;
+      margin: 0 auto;
+      color: var(--text-muted);
+      font-size: 1.05rem;
+    }
+
+    /* 프로그램 카드 그리드 */
+    .section {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 32px 24px 64px;
+    }
+    .section-title {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 24px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 24px;
+    }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+      transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: var(--mint);
+      box-shadow: 0 12px 24px rgba(13, 148, 136, 0.1);
+    }
+
+    /* 카드 상단 캡처 이미지 영역 */
+    .card-thumb {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: linear-gradient(135deg, #f1f5f9, #e6fffa);
+      border-bottom: 1px solid var(--border);
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+    .card-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+    .card:hover .card-thumb img {
+      transform: scale(1.03);
+    }
+    .thumb-fallback {
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      text-align: center;
+      padding: 16px;
+    }
+
+    .card-body {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
+    }
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .card-title {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--text-main);
+      letter-spacing: -0.02em;
+    }
+    .version-tag {
+      font-size: 0.74rem;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--bg-soft-mint);
+      color: var(--teal-dark);
+      border: 1px solid var(--mint-border);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .version-tag.android {
+      background: #ecfdf5;
+      color: #047857;
+      border-color: #a7f3d0;
+    }
+    .card-desc {
+      color: var(--text-muted);
+      font-size: 0.93rem;
+      margin-bottom: 18px;
+    }
+    .feature-list {
+      list-style: none;
+      margin-bottom: 24px;
+      font-size: 0.89rem;
+      color: #334155;
+    }
+    .feature-list li {
+      margin-bottom: 6px;
+      padding-left: 16px;
+      position: relative;
+    }
+    .feature-list li::before {
+      content: "▪";
+      position: absolute;
+      left: 0;
+      color: var(--teal);
+    }
+    .btn-group {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .btn-download {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 13px 16px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.95rem;
+      white-space: nowrap;
+      transition: opacity 0.2s, transform 0.1s;
+    }
+    .btn-download:hover { opacity: 0.92; }
+    .btn-download.playstore {
+      background: linear-gradient(135deg, #059669, #047857);
+    }
+    .btn-sub {
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      padding: 4px;
+    }
+    .btn-sub:hover { color: var(--teal); text-decoration: underline; }
+
+    /* Windows 실행 안내 박스 */
+    .guide-box {
+      background: var(--bg-soft-mint);
+      border: 1px solid var(--mint-border);
+      border-radius: 14px;
+      padding: 24px 28px;
+      margin-top: 28px;
+    }
+    .guide-box h3 {
+      color: var(--teal-dark);
+      font-size: 1.08rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+    .guide-steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+      font-size: 0.9rem;
+      color: #334155;
+    }
+    .step {
+      background: #ffffff;
+      padding: 15px;
+      border-radius: 10px;
+      border: 1px solid #ccfbf1;
+      box-shadow: 0 2px 6px rgba(13, 148, 136, 0.04);
+    }
+    .step strong { color: var(--teal-dark); display: block; margin-bottom: 4px; }
+    .step code {
+      background: #f1f5f9;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.85rem;
+      color: #0f172a;
+    }
+
+    /* 후원 배너 */
+    .sponsor-banner {
+      margin-top: 48px;
+      background: #ffffff;
+      border: 1px solid var(--mint-border);
+      border-radius: 16px;
+      padding: 32px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+    }
+    .sponsor-banner h3 { font-size: 1.2rem; color: var(--text-main); margin-bottom: 6px; }
+    .sponsor-banner p { color: var(--text-muted); font-size: 0.93rem; }
+    .btn-sponsor {
+      padding: 13px 22px;
+      border-radius: 10px;
+      background: var(--teal);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.95rem;
+      white-space: nowrap;
+      transition: background 0.2s;
+    }
+    .btn-sponsor:hover { background: var(--teal-dark); }
+
+    /* 푸터 */
+    footer {
+      border-top: 1px solid var(--border);
+      background: #ffffff;
+      padding: 36px 24px;
+      color: var(--text-muted);
+      font-size: 0.84rem;
+    }
+    .footer-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .footer-inner strong {
+      color: var(--text-main);
+      font-size: 0.92rem;
+      margin-bottom: 2px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 상단 메뉴 -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand">
+        <div class="pixel-logo" aria-hidden="true">
+          <span class="p1"></span><span class="p2"></span><span class="p3"></span>
+          <span class="p4"></span><span class="p5"></span><span class="p6"></span>
+          <span class="p7"></span><span class="p8"></span><span class="p9"></span>
+        </div>
+        <span>또또컴퍼니</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#programs">소프트웨어 & 앱</a>
+        <a href="#install-guide">실행 안내</a>
+        <a href="https://play.google.com/store/search?q=pub%3ADDODDO+Company&c=apps" target="_blank" rel="noopener">Google Play</a>
+        <a href="https://github.com/dukdo2" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://github.com/sponsors/dukdo2" target="_blank" rel="noopener">후원하기</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 메인 소개 -->
+  <section class="hero">
+    <span class="badge">DDODDO COMPANY · SOFTWARE & MOBILE APPS</span>
+    <h1>복잡한 작업은 가볍게,<br />일상을 돕는 실용 소프트웨어</h1>
+    <p>또또컴퍼니에서 직접 개발하고 검증한 Windows 전용 PC 유틸리티와 Google Play 모바일 앱·게임을 만나보세요.</p>
+  </section>
+
+  <!-- 다운로드 카드 영역 -->
+  <main class="section" id="programs">
+    <h2 class="section-title">📦 또또컴퍼니 출시 라인업</h2>
+
+    <div class="grid">
+      <!-- 1. 또또집 (DDODDO Zip) -->
+      <article class="card">
+        <div class="card-thumb">
+          <img src="./ddoddozip.png" alt="또또집 실행 화면" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+          <div class="thumb-fallback" style="display:none;">📷 ddoddozip.png 이미지를 업로드해 주세요</div>
+        </div>
+        <div class="card-body">
+          <div>
+            <div class="card-header">
+              <h3 class="card-title">또또집 (DDODDO Zip)</h3>
+              <span class="version-tag">PC · Windows</span>
+            </div>
+            <p class="card-desc">빠르고 직관적인 파일 압축 및 아카이브 처리를 지원하는 경량 유틸리티입니다.</p>
+            <ul class="feature-list">
+              <li>무설치 포터블(Portable) 실행 지원</li>
+              <li>드래그 앤 드롭 원클릭 압축/해제</li>
+              <li>광고 없는 깔끔한 단일 실행 파일</li>
+            </ul>
+          </div>
+          <div class="btn-group">
+            <a class="btn-download" href="https://github.com/dukdo2/DdoddoZip/releases/latest" target="_blank" rel="noopener">
+              ⬇ 또또집 다운로드
+            </a>
+            <a class="btn-sub" href="https://github.com/dukdo2/DdoddoZip" target="_blank" rel="noopener">
+              GitHub 저장소 및 안내 보기 →
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2. 또또파일변환기 (DdoddoConvert) -->
+      <article class="card">
+        <div class="card-thumb">
+          <img src="./dddoddoconvert.png" alt="또또파일변환기 실행 화면" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+          <div class="thumb-fallback" style="display:none;">📷 dddoddoconvert.png 이미지를 업로드해 주세요</div>
+        </div>
+        <div class="card-body">
+          <div>
+            <div class="card-header">
+              <h3 class="card-title">또또파일변환기 (DdoddoConvert)</h3>
+              <span class="version-tag">PC · Windows</span>
+            </div>
+            <p class="card-desc">다양한 파일 포맷 변환과 배치 작업을 한 번에 처리하는 또또컴퍼니 전용 변환 툴입니다.</p>
+            <ul class="feature-list">
+              <li>간편한 드래그 앤 드롭 일괄 변환 지원</li>
+              <li>Windows 10 / 11 (64-bit) 완벽 호환</li>
+              <li>가볍고 빠른 로컬 처리 속도</li>
+            </ul>
+          </div>
+          <div class="btn-group">
+            <a class="btn-download" href="https://github.com/dukdo2/DdoddoConvert/releases/latest" target="_blank" rel="noopener">
+              ⬇ 또또파일변환기 다운로드
+            </a>
+            <a class="btn-sub" href="https://github.com/dukdo2/DdoddoConvert" target="_blank" rel="noopener">
+              GitHub 저장소 및 안내 보기 →
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3. 모바일 앱 & 게임 (Mobile Apps) -->
+      <article class="card">
+        <div class="card-thumb">
+          <img src="./playstore.png" alt="또또컴퍼니 Google Play 출시 앱" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+          <div class="thumb-fallback" style="display:none;">📷 playstore.png 이미지를 업로드해 주세요</div>
+        </div>
+        <div class="card-body">
+          <div>
+            <div class="card-header">
+              <h3 class="card-title">모바일 앱 & 게임 (Mobile Apps)</h3>
+              <span class="version-tag android">Android · Play Store</span>
+            </div>
+            <p class="card-desc">Google Play 스토어에 정식 출시된 또또컴퍼니의 모바일 애플리케이션과 캐주얼 게임입니다.</p>
+            <ul class="feature-list">
+              <li><b>또또하늘:</b> 직관적이고 깔끔한 날씨 앱</li>
+              <li><b>Gangchi and Sharks!:</b> 캐주얼 아케이드 게임</li>
+              <li>지속적인 신규 앱 및 업데이트 출시</li>
+            </ul>
+          </div>
+          <div class="btn-group">
+            <a class="btn-download playstore" href="https://play.google.com/store/search?q=pub%3ADDODDO+Company&c=apps" target="_blank" rel="noopener">
+              ▶ Google Play 바로가기
+            </a>
+            <a class="btn-sub" href="https://play.google.com/store/search?q=pub%3ADDODDO+Company&c=apps" target="_blank" rel="noopener">
+              출시된 전체 앱 목록 보기 →
+            </a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- 일반인 CS 방지를 위한 실행 안내 -->
+    <div class="guide-box" id="install-guide">
+      <h3>💡 PC 프로그램 처음 실행 시 "Windows의 PC 보호" 파란색 창이 뜨나요?</h3>
+      <p style="font-size: 0.92rem; color: #334155;">
+        개인·소규모 개발사가 배포하는 신규 프로그램은 Microsoft 인증서 등록 전까지 Windows 보안 경고창이 표시될 수 있습니다. 악성코드가 아니므로 아래 순서대로 안전하게 실행해 주세요.
+      </p>
+      <div class="guide-steps">
+        <div class="step">
+          <strong>1단계. 압축 해제</strong>
+          다운로드한 <code>.zip</code> 파일에서 마우스 우클릭 후 <b>[모두 압축 풀기]</b>를 진행합니다.
+        </div>
+        <div class="step">
+          <strong>2단계. 추가 정보 클릭</strong>
+          파란색 'Windows의 PC 보호' 창이 뜨면 좌측 중간의 <b>[추가 정보]</b> 글자를 클릭합니다.
+        </div>
+        <div class="step">
+          <strong>3단계. 실행 버튼 클릭</strong>
+          하단에 새로 나타나는 <b>[실행]</b> 버튼을 누르면 프로그램이 즉시 실행됩니다.
+        </div>
+      </div>
+    </div>
+
+    <!-- GitHub Sponsors 후원 연결 -->
+    <div class="sponsor-banner">
+      <div>
+        <h3>☕ 개발자에게 커피 한 잔 후원하기</h3>
+        <p>프로그램이 유용하셨나요? 보내주신 후원금은 더 좋은 무료 유틸리티 개발과 업데이트에 사용됩니다.</p>
+      </div>
+      <a class="btn-sponsor" href="https://github.com/sponsors/dukdo2" target="_blank" rel="noopener">
+        GitHub Sponsors로 후원하기
+      </a>
+    </div>
+  </main>
+
+  <!-- 푸터 -->
+  <footer>
+    <div class="footer-inner">
+      <strong>또또컴퍼니 (DDODDO Company)</strong>
+      <span>대표자: 김덕도 | 사업자등록번호: 216-18-71857 | 통신판매업신고: 제 2026-안양동안-1477호</span>
+      <span>주소: 경기도 안양시 동안구 관평로 333, 2동 307호</span>
+      <span>© 2026 DDODDO Company. All rights reserved.</span>
+    </div>
+  </footer>
+
+</body>
+</html>
