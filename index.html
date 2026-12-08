@@ -3,530 +3,471 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>또또컴퍼니 (DDODDO Company) | PC 소프트웨어 & 모바일 앱</title>
+  <title>또또컴퍼니 (DDODDO Company) · 광고 없는 Windows 프로그램과 모바일 앱</title>
+  <meta name="description" content="또또컴퍼니가 만든 광고 없는 Windows 프로그램(또또집, 또또파일변환기)과 Google Play 앱(또또하늘, Gangchi and Sharks!)을 내려받으세요." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="또또컴퍼니 (DDODDO Company)" />
+  <meta property="og:description" content="광고 없는 Windows 프로그램과 모바일 앱" />
+  <meta property="og:url" content="https://ddoddocompany.github.io/" />
+  <meta property="og:image" content="https://github.com/dukdo2/DdoddoZip/raw/main/docs/screenshot.png" />
+  <meta name="theme-color" content="#0d9488" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Crect x='9' y='0' width='8' height='8' rx='1.5' fill='%235eead4'/%3E%3Crect x='18' y='0' width='8' height='8' rx='1.5' fill='%2314b8a6'/%3E%3Crect x='0' y='9' width='8' height='8' rx='1.5' fill='%2314b8a6'/%3E%3Crect x='9' y='9' width='8' height='8' rx='1.5' fill='%230d9488'/%3E%3Crect x='0' y='18' width='8' height='8' rx='1.5' fill='%230d9488'/%3E%3Crect x='9' y='18' width='8' height='8' rx='1.5' fill='%230f766e'/%3E%3Crect x='18' y='18' width='8' height='8' rx='1.5' fill='%2314b8a6'/%3E%3C/svg%3E" />
   <style>
     :root {
       --bg-page: #f8fafc;
       --bg-card: #ffffff;
-      --bg-soft-mint: #f0fdfa;
+      --bg-soft: #f0fdfa;
       --teal: #0d9488;
       --teal-dark: #0f766e;
       --mint: #14b8a6;
+      --mint-light: #5eead4;
       --mint-border: #99f6e4;
       --text-main: #0f172a;
-      --text-muted: #475569;
+      --text-body: #334155;
+      --text-muted: #64748b;
       --border: #e2e8f0;
+      --radius: 16px;
+      --shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 4px 16px rgba(15, 23, 42, 0.05);
+      --max: 1120px;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 80px; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Malgun Gothic", sans-serif;
-      background-color: var(--bg-page);
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      background: var(--bg-page);
       color: var(--text-main);
-      line-height: 1.6;
+      line-height: 1.65;
       word-break: keep-all;
+      overflow-wrap: break-word;
+      -webkit-font-smoothing: antialiased;
     }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+    :focus-visible { outline: 3px solid var(--mint); outline-offset: 2px; border-radius: 6px; }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+    .skip { position: absolute; left: -9999px; }
+    .skip:focus { left: 16px; top: 12px; z-index: 200; background: #fff; padding: 8px 12px; border-radius: 8px; }
 
-    a { text-decoration: none; color: inherit; }
-
-    /* 상단 네비게이션 */
+    /* ---------- 상단 메뉴 ---------- */
     header {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: saturate(180%) blur(12px);
+      -webkit-backdrop-filter: saturate(180%) blur(12px);
       border-bottom: 1px solid var(--border);
-      background: rgba(255, 255, 255, 0.9);
-      backdrop-filter: blur(10px);
-      position: sticky;
-      top: 0;
-      z-index: 100;
     }
-    .nav-container {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 16px 24px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-weight: 800;
-      font-size: 1.2rem;
-      color: var(--text-main);
-      letter-spacing: -0.02em;
-    }
-    .pixel-logo {
-      display: grid;
-      grid-template-columns: repeat(3, 6px);
-      grid-template-rows: repeat(3, 6px);
-      gap: 2px;
-    }
-    .pixel-logo span { border-radius: 1px; }
-    .p1 { background: transparent; }
-    .p2 { background: #5eead4; }
-    .p3 { background: var(--mint); }
-    .p4 { background: var(--mint); }
-    .p5 { background: var(--teal); }
-    .p6 { background: transparent; }
-    .p7 { background: var(--teal); }
-    .p8 { background: var(--teal-dark); }
-    .p9 { background: var(--mint); }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 64px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.15rem; letter-spacing: -0.02em; white-space: nowrap; }
+    .brand small { font-weight: 600; font-size: 0.78rem; color: var(--text-muted); letter-spacing: 0.02em; }
+    .logo { display: grid; grid-template-columns: repeat(3, 6px); grid-template-rows: repeat(3, 6px); gap: 2px; }
+    .logo span { border-radius: 1.5px; }
+    .logo .a { background: var(--mint-light); }
+    .logo .b { background: var(--mint); }
+    .logo .c { background: var(--teal); }
+    .logo .d { background: var(--teal-dark); }
+    .nav-links { display: flex; align-items: center; gap: 4px; font-size: 0.92rem; font-weight: 600; color: var(--text-body); }
+    .nav-links a { padding: 8px 12px; border-radius: 8px; transition: background 0.15s, color 0.15s; }
+    .nav-links a:hover { background: var(--bg-soft); color: var(--teal-dark); }
+    .nav-links .nav-cta { background: var(--text-main); color: #fff; }
+    .nav-links .nav-cta:hover { background: var(--teal-dark); color: #fff; }
 
-    .nav-links {
-      display: flex;
-      gap: 20px;
-      font-size: 0.92rem;
-      font-weight: 500;
-      color: var(--text-muted);
-    }
-    .nav-links a:hover { color: var(--teal); }
-
-    /* 히어로 섹션 */
-    .hero {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 72px 24px 48px;
-      text-align: center;
-    }
-    .badge {
-      display: inline-block;
-      padding: 6px 14px;
-      border-radius: 999px;
-      background: var(--bg-soft-mint);
-      color: var(--teal-dark);
-      font-size: 0.85rem;
-      font-weight: 700;
-      margin-bottom: 18px;
-      border: 1px solid var(--mint-border);
+    /* ---------- 첫 화면 ---------- */
+    .hero { padding: 80px 0 56px; text-align: center; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 14px; border-radius: 999px;
+      background: var(--bg-soft); border: 1px solid var(--mint-border);
+      color: var(--teal-dark); font-size: 0.85rem; font-weight: 700;
     }
     .hero h1 {
-      font-size: clamp(2rem, 4vw, 2.9rem);
-      font-weight: 800;
-      line-height: 1.25;
-      margin-bottom: 16px;
-      background: linear-gradient(135deg, #0f172a 35%, var(--teal) 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
+      margin: 20px auto 18px; max-width: 760px;
+      font-size: clamp(2rem, 5vw, 3.1rem); font-weight: 800; line-height: 1.25; letter-spacing: -0.03em;
     }
-    .hero p {
-      max-width: 620px;
-      margin: 0 auto;
-      color: var(--text-muted);
-      font-size: 1.05rem;
-    }
+    .hero h1 em { font-style: normal; color: var(--teal); }
+    .hero .lead { max-width: 600px; margin: 0 auto; color: var(--text-body); font-size: 1.08rem; }
+    .hero-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 32px; }
+    .promise { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 22px; margin-top: 36px; color: var(--text-muted); font-size: 0.9rem; font-weight: 600; list-style: none; }
+    .promise li::before { content: "✓"; color: var(--teal); font-weight: 800; margin-right: 6px; }
 
-    /* 프로그램 카드 그리드 */
-    .section {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 32px 24px 64px;
+    /* ---------- 버튼 ---------- */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 13px 22px; border-radius: 12px; font-weight: 700; font-size: 0.97rem;
+      border: 1px solid transparent; white-space: nowrap;
+      transition: background 0.15s, border-color 0.15s, color 0.15s, transform 0.1s;
     }
-    .section-title {
-      font-size: 1.4rem;
-      font-weight: 800;
-      color: var(--text-main);
-      margin-bottom: 24px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 24px;
-    }
+    .btn:active { transform: translateY(1px); }
+    .btn-primary { background: var(--teal); color: #fff; }
+    .btn-primary:hover { background: var(--teal-dark); }
+    .btn-dark { background: var(--text-main); color: #fff; }
+    .btn-dark:hover { background: #1e293b; }
+    .btn-ghost { background: #fff; color: var(--text-main); border-color: var(--border); }
+    .btn-ghost:hover { border-color: var(--mint); color: var(--teal-dark); }
+    .btn svg { width: 18px; height: 18px; flex: none; }
+
+    /* ---------- 구역 공통 ---------- */
+    section { padding: 56px 0; }
+    .section-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 28px; }
+    .section-head h2 { font-size: 1.6rem; font-weight: 800; letter-spacing: -0.02em; }
+    .section-head p { color: var(--text-muted); font-size: 0.95rem; margin-top: 4px; }
+    .section-head .more { font-size: 0.92rem; font-weight: 700; color: var(--teal-dark); }
+    .section-head .more:hover { text-decoration: underline; }
+
+    /* ---------- PC 프로그램 카드 ---------- */
+    .pc-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
     .card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
-      transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius);
+      box-shadow: var(--shadow); overflow: hidden; display: flex; flex-direction: column;
+      transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
     }
-    .card:hover {
-      transform: translateY(-4px);
-      border-color: var(--mint);
-      box-shadow: 0 12px 24px rgba(13, 148, 136, 0.1);
+    .card:hover { border-color: var(--mint-border); box-shadow: 0 12px 32px rgba(13, 148, 136, 0.10); transform: translateY(-3px); }
+    /* 스크린샷은 자르지 않는다: 고정 높이 틀 안에 원본 비율 그대로 가운데 맞춤 */
+    .shot { height: 320px; padding: 22px; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #f1f5f9, #e6fffa); border-bottom: 1px solid var(--border); }
+    .shot img { width: auto; height: auto; max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 8px; box-shadow: 0 6px 20px rgba(15, 23, 42, 0.14); }
+    .card-body { padding: 26px 26px 24px; display: flex; flex-direction: column; flex: 1; }
+    .card-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+    .card h3 { font-size: 1.3rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.3; }
+    .card h3 .en { display: block; font-size: 0.82rem; font-weight: 600; color: var(--text-muted); letter-spacing: 0; margin-top: 2px; }
+    .ver {
+      flex: none; font-size: 0.78rem; font-weight: 700; padding: 4px 10px; border-radius: 999px;
+      background: var(--bg-soft); color: var(--teal-dark); border: 1px solid var(--mint-border);
     }
+    .tagline { margin: 12px 0 16px; color: var(--text-body); font-size: 0.98rem; font-weight: 600; }
+    .features { list-style: none; display: grid; gap: 8px; margin-bottom: 20px; font-size: 0.92rem; color: var(--text-body); }
+    .features li { position: relative; padding-left: 22px; }
+    .features li::before { content: ""; position: absolute; left: 2px; top: 0.6em; width: 8px; height: 8px; border-radius: 2px; background: var(--mint); }
+    .features b { color: var(--text-main); }
+    .specs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 22px; }
+    .specs span { font-size: 0.78rem; font-weight: 600; color: var(--text-muted); background: #f1f5f9; padding: 3px 9px; border-radius: 6px; }
+    .card-actions { margin-top: auto; display: flex; flex-direction: column; gap: 10px; }
+    .card-actions .btn { width: 100%; }
+    .sub-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 4px 16px; font-size: 0.85rem; color: var(--text-muted); }
+    .sub-links a:hover { color: var(--teal-dark); text-decoration: underline; }
 
-    /* 카드 상단 캡처 이미지 영역 */
-    .card-thumb {
-      width: 100%;
-      aspect-ratio: 16 / 9;
-      background: linear-gradient(135deg, #f1f5f9, #e6fffa);
-      border-bottom: 1px solid var(--border);
-      overflow: hidden;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      position: relative;
+    /* ---------- 모바일 앱 ---------- */
+    .app-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .app {
+      display: flex; gap: 18px; align-items: flex-start; padding: 22px;
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow);
+      transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
     }
-    .card-thumb img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-      transition: transform 0.3s ease;
-    }
-    .card:hover .card-thumb img {
-      transform: scale(1.03);
-    }
-    .thumb-fallback {
-      color: var(--text-muted);
-      font-size: 0.85rem;
-      text-align: center;
-      padding: 16px;
-    }
+    .app:hover { border-color: var(--mint-border); box-shadow: 0 12px 32px rgba(13, 148, 136, 0.10); transform: translateY(-3px); }
+    .app-icon { width: 72px; height: 72px; flex: none; border-radius: 18px; overflow: hidden; background: var(--bg-soft); border: 1px solid var(--border); display: grid; place-items: center; font-size: 1.8rem; }
+    .app-icon img { width: 100%; height: 100%; object-fit: cover; }
+    .app h3 { font-size: 1.12rem; font-weight: 800; letter-spacing: -0.01em; }
+    .app .kind { font-size: 0.8rem; font-weight: 700; color: var(--text-muted); margin-top: 2px; }
+    .app p { margin: 8px 0 14px; font-size: 0.92rem; color: var(--text-body); }
+    .app .go { font-size: 0.9rem; font-weight: 700; color: var(--teal-dark); display: inline-flex; align-items: center; gap: 6px; }
+    .app:hover .go { text-decoration: underline; }
 
-    .card-body {
-      padding: 24px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      flex: 1;
+    /* ---------- 설치 안내 ---------- */
+    .guide { background: #fff; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .guide-grid { display: grid; grid-template-columns: 1fr 1.25fr; gap: 40px; align-items: center; }
+    .guide h2 { font-size: 1.6rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 12px; }
+    .guide .why { color: var(--text-body); font-size: 0.97rem; }
+    .guide .why + .why { margin-top: 10px; }
+    .steps { list-style: none; display: grid; gap: 12px; counter-reset: step; }
+    .steps li {
+      counter-increment: step; position: relative;
+      padding: 16px 18px 16px 62px; border: 1px solid var(--border); border-radius: 14px; background: var(--bg-page);
+      font-size: 0.94rem; color: var(--text-body);
     }
-    .card-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      margin-bottom: 12px;
+    .steps li::before {
+      content: counter(step); position: absolute; left: 18px; top: 16px;
+      width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center;
+      background: var(--teal); color: #fff; font-weight: 800; font-size: 0.9rem;
     }
-    .card-title {
-      font-size: 1.12rem;
-      font-weight: 800;
-      color: var(--text-main);
-      letter-spacing: -0.02em;
-    }
-    .version-tag {
-      font-size: 0.74rem;
-      padding: 3px 8px;
-      border-radius: 6px;
-      background: var(--bg-soft-mint);
-      color: var(--teal-dark);
-      border: 1px solid var(--mint-border);
-      font-weight: 700;
-      white-space: nowrap;
-    }
-    .version-tag.android {
-      background: #ecfdf5;
-      color: #047857;
-      border-color: #a7f3d0;
-    }
-    .card-desc {
-      color: var(--text-muted);
-      font-size: 0.93rem;
-      margin-bottom: 18px;
-    }
-    .feature-list {
-      list-style: none;
-      margin-bottom: 24px;
-      font-size: 0.89rem;
-      color: #334155;
-    }
-    .feature-list li {
-      margin-bottom: 6px;
-      padding-left: 16px;
-      position: relative;
-    }
-    .feature-list li::before {
-      content: "▪";
-      position: absolute;
-      left: 0;
-      color: var(--teal);
-    }
-    .btn-group {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-    .btn-download {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      width: 100%;
-      padding: 13px 16px;
-      border-radius: 10px;
-      background: linear-gradient(135deg, var(--teal), var(--teal-dark));
-      color: #ffffff;
-      font-weight: 700;
-      font-size: 0.95rem;
-      white-space: nowrap;
-      transition: opacity 0.2s, transform 0.1s;
-    }
-    .btn-download:hover { opacity: 0.92; }
-    .btn-download.playstore {
-      background: linear-gradient(135deg, #059669, #047857);
-    }
-    .btn-sub {
-      text-align: center;
-      font-size: 0.82rem;
-      color: var(--text-muted);
-      padding: 4px;
-    }
-    .btn-sub:hover { color: var(--teal); text-decoration: underline; }
+    .steps strong { display: block; color: var(--text-main); font-size: 1rem; margin-bottom: 2px; }
+    .ui { display: inline-block; padding: 0 7px; border-radius: 5px; background: #e0f2fe; color: #075985; font-weight: 700; font-size: 0.88rem; }
+    code { font-family: Consolas, "D2Coding", monospace; font-size: 0.86rem; background: #f1f5f9; padding: 1px 6px; border-radius: 5px; color: var(--text-main); }
 
-    /* Windows 실행 안내 박스 */
-    .guide-box {
-      background: var(--bg-soft-mint);
-      border: 1px solid var(--mint-border);
-      border-radius: 14px;
-      padding: 24px 28px;
-      margin-top: 28px;
+    /* ---------- 후원 ---------- */
+    .sponsor {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px;
+      padding: 36px 40px; border-radius: 20px;
+      background: linear-gradient(135deg, var(--teal-dark), var(--teal) 60%, var(--mint));
+      color: #fff;
     }
-    .guide-box h3 {
-      color: var(--teal-dark);
-      font-size: 1.08rem;
-      font-weight: 800;
-      margin-bottom: 10px;
-    }
-    .guide-steps {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 14px;
-      margin-top: 14px;
-      font-size: 0.9rem;
-      color: #334155;
-    }
-    .step {
-      background: #ffffff;
-      padding: 15px;
-      border-radius: 10px;
-      border: 1px solid #ccfbf1;
-      box-shadow: 0 2px 6px rgba(13, 148, 136, 0.04);
-    }
-    .step strong { color: var(--teal-dark); display: block; margin-bottom: 4px; }
-    .step code {
-      background: #f1f5f9;
-      padding: 2px 6px;
-      border-radius: 4px;
-      font-size: 0.85rem;
-      color: #0f172a;
-    }
+    .sponsor h2 { font-size: 1.4rem; font-weight: 800; margin-bottom: 6px; }
+    .sponsor p { opacity: 0.92; font-size: 0.97rem; max-width: 560px; }
+    .sponsor .btn { background: #fff; color: var(--teal-dark); }
+    .sponsor .btn:hover { background: var(--bg-soft); }
 
-    /* 후원 배너 */
-    .sponsor-banner {
-      margin-top: 48px;
-      background: #ffffff;
-      border: 1px solid var(--mint-border);
-      border-radius: 16px;
-      padding: 32px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 20px;
-      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
-    }
-    .sponsor-banner h3 { font-size: 1.2rem; color: var(--text-main); margin-bottom: 6px; }
-    .sponsor-banner p { color: var(--text-muted); font-size: 0.93rem; }
-    .btn-sponsor {
-      padding: 13px 22px;
-      border-radius: 10px;
-      background: var(--teal);
-      color: #ffffff;
-      font-weight: 700;
-      font-size: 0.95rem;
-      white-space: nowrap;
-      transition: background 0.2s;
-    }
-    .btn-sponsor:hover { background: var(--teal-dark); }
+    /* ---------- 아래 정보 ---------- */
+    footer { background: #fff; border-top: 1px solid var(--border); padding: 40px 0 48px; color: var(--text-muted); font-size: 0.85rem; }
+    .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; }
+    .foot .biz { display: grid; gap: 4px; }
+    .foot .biz strong { color: var(--text-main); font-size: 0.95rem; margin-bottom: 4px; }
+    .foot .links { display: flex; flex-wrap: wrap; gap: 8px 18px; align-content: flex-start; font-weight: 600; color: var(--text-body); }
+    .foot .links a:hover { color: var(--teal-dark); text-decoration: underline; }
+    .foot .copy { width: 100%; padding-top: 16px; border-top: 1px solid var(--border); }
 
-    /* 푸터 */
-    footer {
-      border-top: 1px solid var(--border);
-      background: #ffffff;
-      padding: 36px 24px;
-      color: var(--text-muted);
-      font-size: 0.84rem;
+    /* ---------- 좁은 화면 ---------- */
+    @media (max-width: 860px) {
+      .pc-grid, .app-grid, .guide-grid { grid-template-columns: 1fr; }
+      .guide-grid { gap: 24px; }
     }
-    .footer-inner {
-      max-width: 1120px;
-      margin: 0 auto;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
+    @media (max-width: 640px) {
+      .wrap { padding: 0 18px; }
+      .nav { height: 58px; }
+      .brand small { display: none; }
+      .nav-links a:not(.nav-cta) { display: none; }
+      .hero { padding: 52px 0 36px; }
+      .hero-actions .btn { width: 100%; }
+      section { padding: 40px 0; }
+      .card-body { padding: 22px 20px 20px; }
+      .shot { height: auto; max-height: 380px; padding: 16px; }
+      .app { padding: 18px; gap: 14px; }
+      .app-icon { width: 60px; height: 60px; border-radius: 15px; }
+      .sponsor { padding: 28px 24px; }
+      .sponsor .btn { width: 100%; }
     }
-    .footer-inner strong {
-      color: var(--text-main);
-      font-size: 0.92rem;
-      margin-bottom: 2px;
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition: none !important; }
+      .card:hover, .app:hover { transform: none; }
     }
   </style>
 </head>
 <body>
+  <a class="skip" href="#pc">본문으로 건너뛰기</a>
 
-  <!-- 상단 메뉴 -->
   <header>
-    <div class="nav-container">
-      <a href="#" class="brand">
-        <div class="pixel-logo" aria-hidden="true">
-          <span class="p1"></span><span class="p2"></span><span class="p3"></span>
-          <span class="p4"></span><span class="p5"></span><span class="p6"></span>
-          <span class="p7"></span><span class="p8"></span><span class="p9"></span>
-        </div>
-        <span>또또컴퍼니</span>
+    <div class="wrap nav">
+      <a href="#" class="brand" aria-label="또또컴퍼니 처음으로">
+        <span class="logo" aria-hidden="true">
+          <span></span><span class="a"></span><span class="b"></span>
+          <span class="b"></span><span class="c"></span><span></span>
+          <span class="c"></span><span class="d"></span><span class="b"></span>
+        </span>
+        또또컴퍼니 <small>DDODDO Company</small>
       </a>
-      <nav class="nav-links">
-        <a href="#programs">소프트웨어 & 앱</a>
-        <a href="#install-guide">실행 안내</a>
-        <a href="https://play.google.com/store/search?q=pub%3ADDODDO+Company&c=apps" target="_blank" rel="noopener">Google Play</a>
+      <nav class="nav-links" aria-label="주 메뉴">
+        <a href="#pc">PC 프로그램</a>
+        <a href="#apps">모바일 앱</a>
+        <a href="#install">설치 안내</a>
         <a href="https://github.com/dukdo2" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://github.com/sponsors/dukdo2" target="_blank" rel="noopener">후원하기</a>
+        <a class="nav-cta" href="https://github.com/sponsors/dukdo2" target="_blank" rel="noopener">♥ 후원하기</a>
       </nav>
     </div>
   </header>
 
-  <!-- 메인 소개 -->
-  <section class="hero">
-    <span class="badge">DDODDO COMPANY · SOFTWARE & MOBILE APPS</span>
-    <h1>복잡한 작업은 가볍게,<br />일상을 돕는 실용 소프트웨어</h1>
-    <p>또또컴퍼니에서 직접 개발하고 검증한 Windows 전용 PC 유틸리티와 Google Play 모바일 앱·게임을 만나보세요.</p>
-  </section>
-
-  <!-- 다운로드 카드 영역 -->
-  <main class="section" id="programs">
-    <h2 class="section-title">📦 또또컴퍼니 출시 라인업</h2>
-
-    <div class="grid">
-      <!-- 1. 또또집 (DDODDO Zip) -->
-      <article class="card">
-        <div class="card-thumb">
-          <img src="https://github.com/dukdo2/DdoddoZip/raw/main/docs/screenshot.png" alt="또또집 실행 화면" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
-          <div class="thumb-fallback" style="display:none;">📷 또또집 (DdoddoZip)</div>
-        </div>
-        <div class="card-body">
-          <div>
-            <div class="card-header">
-              <h3 class="card-title">또또집 (DDODDO Zip)</h3>
-              <span class="version-tag">PC · Windows</span>
-            </div>
-            <p class="card-desc">빠르고 직관적인 파일 압축 및 아카이브 처리를 지원하는 경량 유틸리티입니다.</p>
-            <ul class="feature-list">
-              <li>무설치 포터블(Portable) 실행 지원</li>
-              <li>드래그 앤 드롭 원클릭 압축/해제</li>
-              <li>광고 없는 깔끔한 단일 실행 파일</li>
-            </ul>
-          </div>
-          <div class="btn-group">
-            <a class="btn-download" href="https://github.com/dukdo2/DdoddoZip" target="_blank" rel="noopener">
-              ⬇ 또또집 상세 및 다운로드
-            </a>
-            <a class="btn-sub" href="https://github.com/dukdo2/DdoddoZip/releases" target="_blank" rel="noopener">
-              전체 릴리스 버전 목록 보기 →
-            </a>
-          </div>
-        </div>
-      </article>
-
-      <!-- 2. 또또파일변환기 (DdoddoConvert) -->
-      <article class="card">
-        <div class="card-thumb">
-          <img src="https://github.com/dukdo2/DdoddoConvert/raw/main/docs/screenshot.png" alt="또또파일변환기 실행 화면" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
-          <div class="thumb-fallback" style="display:none;">📷 또또파일변환기 (DdoddoConvert)</div>
-        </div>
-        <div class="card-body">
-          <div>
-            <div class="card-header">
-              <h3 class="card-title">또또파일변환기 (DdoddoConvert)</h3>
-              <span class="version-tag">PC · Windows</span>
-            </div>
-            <p class="card-desc">다양한 파일 포맷 변환과 배치 작업을 한 번에 처리하는 또또컴퍼니 전용 변환 툴입니다.</p>
-            <ul class="feature-list">
-              <li>간편한 드래그 앤 드롭 일괄 변환 지원</li>
-              <li>Windows 10 / 11 (64-bit) 완벽 호환</li>
-              <li>가볍고 빠른 로컬 처리 속도</li>
-            </ul>
-          </div>
-          <div class="btn-group">
-            <a class="btn-download" href="https://github.com/dukdo2/DdoddoConvert" target="_blank" rel="noopener">
-              ⬇ 또또파일변환기 상세 및 다운로드
-            </a>
-            <a class="btn-sub" href="https://github.com/dukdo2/DdoddoConvert/releases" target="_blank" rel="noopener">
-              전체 릴리스 버전 목록 보기 →
-            </a>
-          </div>
-        </div>
-      </article>
-
-      <!-- 3. 모바일 앱 & 게임 (Mobile Apps) -->
-      <article class="card">
-        <div class="card-thumb">
-          <img src="./playstore.png" alt="또또컴퍼니 Google Play 출시 앱" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
-          <div class="thumb-fallback" style="display:none;">📱 Google Play · DDODDO Company</div>
-        </div>
-        <div class="card-body">
-          <div>
-            <div class="card-header">
-              <h3 class="card-title">모바일 앱 & 게임 (Mobile Apps)</h3>
-              <span class="version-tag android">Android · Play Store</span>
-            </div>
-            <p class="card-desc">Google Play 스토어에 정식 출시된 또또컴퍼니의 모바일 애플리케이션과 캐주얼 게임입니다.</p>
-            <ul class="feature-list">
-              <li><b>또또하늘:</b> 직관적이고 깔끔한 날씨 앱</li>
-              <li><b>Gangchi and Sharks!:</b> 캐주얼 아케이드 게임</li>
-              <li>지속적인 신규 앱 및 업데이트 출시</li>
-            </ul>
-          </div>
-          <div class="btn-group">
-            <a class="btn-download playstore" href="https://play.google.com/store/search?q=pub%3ADDODDO+Company&c=apps" target="_blank" rel="noopener">
-              ▶ Google Play 바로가기
-            </a>
-            <a class="btn-sub" href="https://play.google.com/store/search?q=pub%3ADDODDO+Company&c=apps" target="_blank" rel="noopener">
-              출시된 전체 앱 목록 보기 →
-            </a>
-          </div>
-        </div>
-      </article>
+  <main>
+    <!-- 첫 화면 -->
+    <div class="wrap hero">
+      <span class="eyebrow">Windows 프로그램 · Android 앱</span>
+      <h1>광고 없이, <em>필요한 기능만</em><br />가볍게 만든 소프트웨어</h1>
+      <p class="lead">또또컴퍼니는 압축, 파일 변환, 미세먼지 알림처럼 매일 쓰는 도구를 만듭니다. 설치 파일 하나로 바로 쓰고, 소스 코드는 GitHub에 모두 공개되어 있습니다.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#pc">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10.5 4.5v7H3zm0 13 7.5 1v-7H3zm8.5 1.1L21 21v-8.5h-9.5zm0-15.2v7.1H21V3z"/></svg>
+          PC 프로그램 받기
+        </a>
+        <a class="btn btn-ghost" href="#apps">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm0 3v13h10V5zm5 14.2a1 1 0 1 0 0 .01z"/></svg>
+          모바일 앱 보기
+        </a>
+      </div>
+      <ul class="promise" aria-label="또또컴퍼니 프로그램의 공통점">
+        <li>광고·번들 설치 없음</li>
+        <li>PC 프로그램 무료</li>
+        <li>소스 코드 공개</li>
+        <li>Windows 10/11 64비트</li>
+      </ul>
     </div>
 
-    <!-- 일반인 CS 방지를 위한 실행 안내 -->
-    <div class="guide-box" id="install-guide">
-      <h3>💡 PC 프로그램 처음 실행 시 "Windows의 PC 보호" 파란색 창이 뜨나요?</h3>
-      <p style="font-size: 0.92rem; color: #334155;">
-        개인·소규모 개발사가 배포하는 신규 프로그램은 Microsoft 인증서 등록 전까지 Windows 보안 경고창이 표시될 수 있습니다. 악성코드가 아니므로 아래 순서대로 안전하게 실행해 주세요.
-      </p>
-      <div class="guide-steps">
-        <div class="step">
-          <strong>1단계. 압축 해제</strong>
-          다운로드한 <code>.zip</code> 파일에서 마우스 우클릭 후 <b>[모두 압축 풀기]</b>를 진행합니다.
+    <!-- PC 프로그램 -->
+    <section id="pc">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>PC 프로그램</h2>
+            <p>Windows 10/11 64비트 · 무료 · 설치 파일 하나로 바로 씁니다.</p>
+          </div>
         </div>
-        <div class="step">
-          <strong>2단계. 추가 정보 클릭</strong>
-          파란색 'Windows의 PC 보호' 창이 뜨면 좌측 중간의 <b>[추가 정보]</b> 글자를 클릭합니다.
-        </div>
-        <div class="step">
-          <strong>3단계. 실행 버튼 클릭</strong>
-          하단에 새로 나타나는 <b>[실행]</b> 버튼을 누르면 프로그램이 즉시 실행됩니다.
+
+        <div class="pc-grid">
+          <!-- 또또집 -->
+          <article class="card" data-repo="dukdo2/DdoddoZip" data-asset="setup.exe">
+            <div class="shot">
+              <img src="https://github.com/dukdo2/DdoddoZip/raw/main/docs/screenshot.png" alt="또또집에서 압축 파일 안의 파일 목록을 보는 화면" loading="lazy" width="946" height="593" />
+            </div>
+            <div class="card-body">
+              <div class="card-top">
+                <h3>또또집<span class="en">DdoddoZip · 압축 프로그램</span></h3>
+                <span class="ver" data-ver>v1.3.0</span>
+              </div>
+              <p class="tagline">광고 없는 가벼운 압축 프로그램</p>
+              <ul class="features">
+                <li><b>한글 파일명 자동 처리</b> — 옛 Windows나 Mac에서 만든 ZIP도 이름이 깨지지 않습니다.</li>
+                <li><b>탐색기 우클릭으로 바로</b> — 압축하기, 여기에 풀기 등 6가지 메뉴</li>
+                <li><b>압축 파일 안 검색·미리보기</b> — 풀기 전에 그림·글 파일 확인</li>
+                <li><b>AES-256 암호</b>와 풀지 않고 손상 여부만 보는 무결성 검사</li>
+              </ul>
+              <div class="specs" aria-label="지원 형식">
+                <span>압축: ZIP · 7Z · TAR</span>
+                <span>풀기: RAR · ISO · CAB 외</span>
+              </div>
+              <div class="card-actions">
+                <a class="btn btn-primary" data-dl href="https://github.com/dukdo2/DdoddoZip/releases/latest">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+                  <span data-dl-label>설치 파일 받기</span>
+                </a>
+                <div class="sub-links">
+                  <a href="https://github.com/dukdo2/DdoddoZip#readme" target="_blank" rel="noopener">자세한 설명</a>
+                  <a href="https://github.com/dukdo2/DdoddoZip/releases" target="_blank" rel="noopener">이전 버전</a>
+                  <a href="https://github.com/dukdo2/DdoddoZip/issues" target="_blank" rel="noopener">문제 알리기</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 또또파일변환기 -->
+          <article class="card" data-repo="dukdo2/DdoddoConvert" data-asset="setup.exe">
+            <div class="shot">
+              <img src="https://github.com/dukdo2/DdoddoConvert/raw/main/docs/screenshot.png" alt="또또파일변환기에서 바꿀 형식을 고르는 화면" loading="lazy" width="746" height="733" />
+            </div>
+            <div class="card-body">
+              <div class="card-top">
+                <h3>또또파일변환기<span class="en">DdoddoConvert · 파일 변환 프로그램</span></h3>
+                <span class="ver" data-ver>v1.0.0</span>
+              </div>
+              <p class="tagline">확장자를 안전하게 바꾸는 파일 변환 프로그램</p>
+              <ul class="features">
+                <li><b>진짜 형식으로 변환</b> — 이름만 바꾸지 않고 새 형식으로 다시 만들어 그대로 열립니다.</li>
+                <li><b>끌어다 놓으면 끝</b> — 이미지·음원·영상·문서를 자동으로 알아봅니다.</li>
+                <li><b>한글(HWP·HWPX) 문서도</b> — 한글 프로그램 없이 Word·PDF·텍스트로</li>
+                <li><b>PDF 합치기·나누기</b>, 문서를 그림으로, 그림을 PDF로</li>
+              </ul>
+              <div class="specs" aria-label="지원 종류">
+                <span>이미지</span><span>음원</span><span>영상</span><span>Office 문서</span><span>HWP</span><span>PDF</span>
+              </div>
+              <div class="card-actions">
+                <a class="btn btn-primary" data-dl href="https://github.com/dukdo2/DdoddoConvert/releases/latest">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+                  <span data-dl-label>설치 파일 받기</span>
+                </a>
+                <div class="sub-links">
+                  <a href="https://github.com/dukdo2/DdoddoConvert#readme" target="_blank" rel="noopener">자세한 설명</a>
+                  <a data-zip href="https://github.com/dukdo2/DdoddoConvert/releases/latest">설치 없이 쓰기 (ZIP)</a>
+                  <a href="https://github.com/dukdo2/DdoddoConvert/issues" target="_blank" rel="noopener">문제 알리기</a>
+                </div>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
-    </div>
+    </section>
 
-    <!-- GitHub Sponsors 후원 연결 -->
-    <div class="sponsor-banner">
-      <div>
-        <h3>☕ 개발자에게 커피 한 잔 후원하기</h3>
-        <p>프로그램이 유용하셨나요? 보내주신 후원금은 더 좋은 무료 유틸리티 개발과 업데이트에 사용됩니다.</p>
+    <!-- 모바일 앱 -->
+    <section id="apps" style="padding-top: 8px;">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>모바일 앱</h2>
+            <p>Google Play에서 받을 수 있습니다.</p>
+          </div>
+          <a class="more" href="https://play.google.com/store/search?q=pub%3ADDODDO+Company&c=apps" target="_blank" rel="noopener">Google Play에서 모두 보기 →</a>
+        </div>
+
+        <div class="app-grid">
+          <a class="app" href="https://play.google.com/store/apps/details?id=com.ddoddo.haneul" target="_blank" rel="noopener">
+            <span class="app-icon">
+              <img src="https://play-lh.googleusercontent.com/pcsb/AEecphYGcTYQVNAwTdq77wrboc9s-xOWbtNqJ9CN0-5phBu8P5N-8DC8o6v_icSwnNU9fPZv05Fbk-dKtaf18gt8xTchZmDxTtUR=w144-h144" alt="" loading="lazy" onerror="this.replaceWith('☁️')" />
+            </span>
+            <span>
+              <h3>또또하늘</h3>
+              <span class="kind">미세먼지 앱 · Android · 유료</span>
+              <p>미세먼지를 WHO 기준으로 보여 주고, 기준을 넘는 날에만 알려 줍니다. 광고와 회원가입이 없습니다.</p>
+              <span class="go">Google Play에서 보기 →</span>
+            </span>
+          </a>
+
+          <a class="app" href="https://play.google.com/store/apps/details?id=com.KDD.Gangchi" target="_blank" rel="noopener">
+            <span class="app-icon">
+              <img src="https://play-lh.googleusercontent.com/VanhEJt-lebtho9fCOv8y4-Qa9bU-MAF3jUJGatob-ZKo5KpNGJJ0VcuhT_eXAEWj2Zei4dGGOio4_VvccA9=w144-h144" alt="" loading="lazy" onerror="this.replaceWith('🦭')" />
+            </span>
+            <span>
+              <h3>Gangchi and Sharks!</h3>
+              <span class="kind">캐주얼 게임 · Android</span>
+              <p>강치를 밀어 움직여 상어를 피하고, 더 오래 살아남는 게임입니다.</p>
+              <span class="go">Google Play에서 보기 →</span>
+            </span>
+          </a>
+        </div>
       </div>
-      <a class="btn-sponsor" href="https://github.com/sponsors/dukdo2" target="_blank" rel="noopener">
-        GitHub Sponsors로 후원하기
-      </a>
-    </div>
+    </section>
+
+    <!-- 설치 안내 -->
+    <section id="install" class="guide">
+      <div class="wrap guide-grid">
+        <div>
+          <h2>처음 실행할 때 파란 경고 창이 뜨나요?</h2>
+          <p class="why">또또컴퍼니 프로그램은 아직 코드 서명 인증서가 없어서, 처음 실행할 때 <span class="ui">Windows의 PC 보호</span> 창이 뜰 수 있습니다.</p>
+          <p class="why">프로그램은 GitHub에서만 배포하고 소스 코드도 모두 공개되어 있습니다. 오른쪽 순서대로 실행해 주세요.</p>
+        </div>
+        <ol class="steps">
+          <li><strong>설치 파일 받기</strong>위의 <span class="ui">설치 파일 받기</span> 버튼으로 <code>…-setup.exe</code> 파일을 받아 실행합니다.</li>
+          <li><strong>추가 정보 누르기</strong>파란 <span class="ui">Windows의 PC 보호</span> 창이 뜨면 안내 문구 아래의 <span class="ui">추가 정보</span>를 누릅니다.</li>
+          <li><strong>실행 누르기</strong>아래에 새로 나타난 <span class="ui">실행</span> 버튼을 누르면 설치가 시작됩니다.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 후원 -->
+    <section>
+      <div class="wrap">
+        <div class="sponsor">
+          <div>
+            <h2>☕ 도움이 되셨다면 커피 한 잔 후원해 주세요</h2>
+            <p>후원금은 프로그램을 계속 무료로, 광고 없이 고쳐 나가는 데 씁니다.</p>
+          </div>
+          <a class="btn" href="https://github.com/sponsors/dukdo2" target="_blank" rel="noopener">GitHub Sponsors로 후원하기</a>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <!-- 푸터 -->
   <footer>
-    <div class="footer-inner">
-      <strong>또또컴퍼니 (DDODDO Company)</strong>
-      <span>대표자: 김덕도 | 사업자등록번호: 216-18-71857 | 통신판매업신고: 제 2026-안양동안-1477호</span>
-      <span>주소: 경기도 안양시 동안구 관평로 333, 2동 307호</span>
-      <span>© 2026 DDODDO Company. All rights reserved.</span>
+    <div class="wrap foot">
+      <div class="biz">
+        <strong>또또컴퍼니 (DDODDO Company)</strong>
+        <span>대표자 김덕도 · 사업자등록번호 216-18-71857 · 통신판매업신고 제2026-안양동안-1477호</span>
+        <span>경기도 안양시 동안구 관평로 333, 2동 307호</span>
+      </div>
+      <nav class="links" aria-label="바로 가기">
+        <a href="https://github.com/dukdo2" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://play.google.com/store/search?q=pub%3ADDODDO+Company&c=apps" target="_blank" rel="noopener">Google Play</a>
+        <a href="https://dukdo2.github.io/ddoddo-policies/" target="_blank" rel="noopener">개인정보처리방침</a>
+        <a href="https://github.com/sponsors/dukdo2" target="_blank" rel="noopener">후원하기</a>
+      </nav>
+      <p class="copy">© 2026 DDODDO Company. All rights reserved.</p>
     </div>
   </footer>
 
+  <script>
+    // 최신 릴리스를 읽어 버전 표시와 다운로드 링크를 바로 받기로 바꾼다.
+    // 실패하면(오프라인, API 한도) HTML에 적힌 값과 Releases 페이지 링크가 그대로 남는다.
+    document.querySelectorAll('[data-repo]').forEach(async (card) => {
+      try {
+        const res = await fetch('https://api.github.com/repos/' + card.dataset.repo + '/releases/latest');
+        if (!res.ok) return;
+        const rel = await res.json();
+        const ver = card.querySelector('[data-ver]');
+        if (ver && rel.tag_name) ver.textContent = rel.tag_name.startsWith('v') ? rel.tag_name : 'v' + rel.tag_name;
+        const assets = rel.assets || [];
+        const mb = (a) => Math.round(a.size / 1048576) + 'MB';
+        const setup = assets.find((a) => a.name.endsWith('-setup.exe'));
+        if (setup) {
+          card.querySelector('[data-dl]').href = setup.browser_download_url;
+          card.querySelector('[data-dl-label]').textContent = '설치 파일 받기 (' + mb(setup) + ')';
+        }
+        const zip = card.querySelector('[data-zip]');
+        const zipAsset = assets.find((a) => a.name.endsWith('.zip'));
+        if (zip && zipAsset) zip.href = zipAsset.browser_download_url;
+      } catch (e) { /* 정적 링크 유지 */ }
+    });
+  </script>
 </body>
 </html>
