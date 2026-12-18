@@ -104,32 +104,42 @@
           {
             "@type": "Question",
             "name": "광고나 번들 설치가 있나요?",
-            "acceptedAnswer": { "@type": "Answer", "text": "없습니다. 또또집과 또또변환기는 광고와 번들 설치가 없는 무료 오픈소스(MIT) Windows 프로그램이고, 또또하늘과 또또토글에도 광고가 없습니다." }
+            "acceptedAnswer": { "@type": "Answer", "text": "없어요. 또또집과 또또변환기는 광고와 번들 설치가 없는 무료 Windows 프로그램이고, 또또하늘과 또또토글에도 광고가 없어요." }
           },
           {
             "@type": "Question",
             "name": "맥에서 받은 ZIP 파일의 한글 파일명이 깨질 때는 어떻게 하나요?",
-            "acceptedAnswer": { "@type": "Answer", "text": "또또집(DdoddoZip)은 예전 Windows(CP949)와 macOS에서 만든 ZIP의 한글 파일명 깨짐을 자동으로 보정해 풀어 줍니다." }
+            "acceptedAnswer": { "@type": "Answer", "text": "또또집(DdoddoZip)은 예전 Windows(CP949)와 macOS에서 만든 ZIP의 한글 파일명 깨짐을 자동으로 보정해 풀어 줘요." }
+          },
+          {
+            "@type": "Question",
+            "name": "처음 실행할 때 파란 경고 창이 뜨는데 어떻게 하나요?",
+            "acceptedAnswer": { "@type": "Answer", "text": "아직 코드 서명 인증서가 없어서 Windows의 PC 보호(SmartScreen) 창이 뜰 수 있어요. 이 페이지의 버튼으로 받은 파일인지 확인한 뒤, 창에서 추가 정보를 누르고 실행을 눌러 주세요." }
           },
           {
             "@type": "Question",
             "name": "한글(HWP) 프로그램 없이 HWP를 Word나 PDF로 바꿀 수 있나요?",
-            "acceptedAnswer": { "@type": "Answer", "text": "네. 또또변환기(DdoddoConvert)는 한글 프로그램 없이 HWP·HWPX 파일을 Word, PDF, 텍스트로 변환하고 글꼴·표 같은 서식을 최대한 보존합니다. Windows 10/11 64비트에서 무료로 쓸 수 있습니다." }
+            "acceptedAnswer": { "@type": "Answer", "text": "네. 또또변환기(DdoddoConvert)는 한글 프로그램 없이 HWP·HWPX 파일을 Word, PDF, 텍스트로 바꾸고 글꼴·표 같은 서식을 최대한 그대로 옮겨요. Windows 10/11 64비트에서 무료로 쓸 수 있어요." }
           },
           {
             "@type": "Question",
             "name": "사진 배경을 지울 때 사진이 서버로 전송되나요?",
-            "acceptedAnswer": { "@type": "Answer", "text": "아니요. 또또변환기의 AI 배경 지우기는 내 PC 안에서 처리합니다. 최초 1회 약 4.6MB 모델을 내려받은 뒤에는 오프라인으로 동작하며 워터마크와 계정이 없습니다." }
+            "acceptedAnswer": { "@type": "Answer", "text": "아니요. 또또변환기의 AI 배경 지우기는 내 PC 안에서 처리해요. 처음 한 번 약 4.6MB 파일을 내려받은 뒤에는 오프라인으로 동작하고, 워터마크와 계정이 없어요." }
           },
           {
             "@type": "Question",
             "name": "또또하늘은 어떤 미세먼지 기준을 쓰나요?",
-            "acceptedAnswer": { "@type": "Answer", "text": "WHO 기준 4단계(좋음·보통·나쁨·매우 나쁨)를 씁니다. 국내 기준보다 엄격해 다른 앱과 등급이 다르게 표시될 수 있습니다." }
+            "acceptedAnswer": { "@type": "Answer", "text": "WHO 기준 4단계(좋음·보통·나쁨·매우 나쁨)를 써요. 국내 기준보다 엄격해서 다른 앱과 등급이 다르게 표시될 수 있어요." }
           },
           {
             "@type": "Question",
             "name": "또또토글을 처음 설정하려면 무엇이 필요한가요?",
-            "acceptedAnswer": { "@type": "Answer", "text": "설치 후 처음 한 번 PC에서 ADB로 권한을 부여해야 합니다. 이후에는 빠른 설정 타일 한 번으로 개발자 옵션을 켜고 끌 수 있습니다." }
+            "acceptedAnswer": { "@type": "Answer", "text": "설치 후 처음 한 번 PC에서 ADB로 권한을 부여해야 해요. 이후에는 빠른 설정 타일 한 번으로 개발자 옵션을 켜고 끌 수 있어요." }
+          },
+          {
+            "@type": "Question",
+            "name": "사진에 찍힌 위치 정보도 지울 수 있나요?",
+            "acceptedAnswer": { "@type": "Answer", "text": "네. 또또변환기에서 같은 형식으로 저장하면 사진은 그대로 두고 촬영 위치와 카메라 정보(EXIF)만 지워요. 공유하기 전에 한 번 거쳐 가면 편해요." }
           }
         ]
       }
@@ -316,6 +326,19 @@
     .faq-list summary::after { content: "+"; position: absolute; right: 20px; top: 50%; transform: translateY(-50%); font-size: 1.3rem; font-weight: 700; color: var(--teal); }
     .faq-list details[open] summary::after { content: "−"; }
     .faq-list .answer { padding: 0 20px 18px; color: var(--text-body); font-size: 0.95rem; }
+    .faq-list details[hidden] { display: none; }
+    .faq-list details.fade-in { animation: faq-fade 0.25s ease both; }
+    @keyframes faq-fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+    .faq-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; max-width: 800px; }
+    .faq-tabs button {
+      font: inherit; font-size: 0.9rem; font-weight: 700; cursor: pointer;
+      padding: 8px 16px; border-radius: 999px; border: 1px solid var(--border);
+      background: var(--bg-card); color: var(--text-body);
+      transition: background 0.15s, border-color 0.15s, color 0.15s;
+    }
+    .faq-tabs button:hover { border-color: var(--mint); color: var(--teal-dark); }
+    .faq-tabs button[aria-selected="true"] { background: var(--teal); border-color: var(--teal); color: #fff; }
+    .faq-more { margin-top: 24px; }
 
     /* ---------- 후원 ---------- */
     .sponsor {
@@ -360,7 +383,7 @@
     }
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
-      * { transition: none !important; }
+      * { transition: none !important; animation: none !important; }
       .card:hover, .app:hover { transform: none; }
     }
   </style>
@@ -573,32 +596,48 @@
             <p>또또컴퍼니 프로그램과 앱에 대해 자주 받는 질문이에요.</p>
           </div>
         </div>
-        <div class="faq-list">
-          <details>
+        <div class="faq-tabs" role="tablist" aria-label="제품별 질문 보기">
+          <button type="button" role="tab" id="faq-tab-all" aria-selected="true" aria-controls="faq-panel" data-filter="all">전체</button>
+          <button type="button" role="tab" id="faq-tab-ddoddozip" aria-selected="false" aria-controls="faq-panel" tabindex="-1" data-filter="ddoddozip">또또집</button>
+          <button type="button" role="tab" id="faq-tab-ddoddoconvert" aria-selected="false" aria-controls="faq-panel" tabindex="-1" data-filter="ddoddoconvert">또또변환기</button>
+          <button type="button" role="tab" id="faq-tab-airquality" aria-selected="false" aria-controls="faq-panel" tabindex="-1" data-filter="airquality">또또하늘</button>
+          <button type="button" role="tab" id="faq-tab-devmodetoggle" aria-selected="false" aria-controls="faq-panel" tabindex="-1" data-filter="devmodetoggle">또또토글</button>
+        </div>
+        <div class="faq-list" id="faq-panel" role="tabpanel" aria-labelledby="faq-tab-all">
+          <details data-cat="common">
             <summary>광고나 번들 설치가 있나요?</summary>
             <p class="answer">없어요. 또또집과 또또변환기는 광고와 번들 설치가 없는 무료 Windows 프로그램이고, 또또하늘과 또또토글에도 광고가 없어요.</p>
           </details>
-          <details>
+          <details data-cat="ddoddozip">
             <summary>맥에서 받은 ZIP 파일의 한글 파일명이 깨질 때는 어떻게 하나요?</summary>
             <p class="answer">또또집(DdoddoZip)은 예전 Windows(CP949)와 macOS에서 만든 ZIP의 한글 파일명 깨짐을 자동으로 보정해 풀어 줘요.</p>
           </details>
-          <details>
+          <details data-cat="common ddoddozip ddoddoconvert">
+            <summary>처음 실행할 때 파란 경고 창이 뜨는데 어떻게 하나요?</summary>
+            <p class="answer">아직 코드 서명 인증서가 없어서 Windows의 PC 보호(SmartScreen) 창이 뜰 수 있어요. 이 페이지의 버튼으로 받은 파일인지 확인한 뒤, 창에서 <b>추가 정보</b>를 누르고 <b>실행</b>을 눌러 주세요.</p>
+          </details>
+          <details data-cat="ddoddoconvert">
             <summary>한글(HWP) 프로그램 없이 HWP를 Word나 PDF로 바꿀 수 있나요?</summary>
             <p class="answer">네. 또또변환기(DdoddoConvert)는 한글 프로그램 없이 HWP·HWPX 파일을 Word, PDF, 텍스트로 바꾸고 글꼴·표 같은 서식을 최대한 그대로 옮겨요. Windows 10/11 64비트에서 무료로 쓸 수 있어요.</p>
           </details>
-          <details>
+          <details data-cat="ddoddoconvert">
             <summary>사진 배경을 지울 때 사진이 서버로 전송되나요?</summary>
             <p class="answer">아니요. 또또변환기의 AI 배경 지우기는 내 PC 안에서 처리해요. 처음 한 번 약 4.6MB 파일을 내려받은 뒤에는 오프라인으로 동작하고, 워터마크와 계정이 없어요.</p>
           </details>
-          <details>
+          <details data-cat="airquality">
             <summary>또또하늘은 어떤 미세먼지 기준을 쓰나요?</summary>
             <p class="answer">WHO 기준 4단계(좋음·보통·나쁨·매우 나쁨)를 써요. 국내 기준보다 엄격해서 다른 앱과 등급이 다르게 표시될 수 있어요.</p>
           </details>
-          <details>
+          <details data-cat="devmodetoggle">
             <summary>또또토글을 처음 설정하려면 무엇이 필요한가요?</summary>
             <p class="answer">설치 후 처음 한 번 PC에서 ADB로 권한을 부여해야 해요. 이후에는 빠른 설정 타일 한 번으로 개발자 옵션을 켜고 끌 수 있어요.</p>
           </details>
+          <details data-cat="ddoddoconvert">
+            <summary>사진에 찍힌 위치 정보도 지울 수 있나요?</summary>
+            <p class="answer">네. 또또변환기에서 같은 형식으로 저장하면 사진은 그대로 두고 촬영 위치와 카메라 정보(EXIF)만 지워요. 공유하기 전에 한 번 거쳐 가면 편해요.</p>
+          </details>
         </div>
+        <p class="faq-more"><a class="btn btn-ghost" href="faq.html">질문 모두 보기 →</a></p>
       </div>
     </section>
 
@@ -607,7 +646,7 @@
       <div class="wrap">
         <div class="sponsor">
           <div>
-            <h2>도움이 되셨다면 커피 한 잔 후원해 주세요</h2>
+            <h2>커피 한 잔 사주세요!</h2>
             <p>후원금은 프로그램을 계속 무료로, 광고 없이 고쳐 나가는 데 써요.</p>
           </div>
           <a class="btn" href="https://github.com/sponsors/dukdo2" target="_blank" rel="noopener">GitHub Sponsors로 후원하기</a>
@@ -657,6 +696,41 @@
         if (zip && zipAsset) zip.href = zipAsset.browser_download_url;
       } catch (e) { /* 정적 링크 유지 */ }
     });
+  </script>
+  <script>
+    // 자주 묻는 질문 탭: 선택한 제품의 질문만 보여 준다. JS가 꺼져 있으면 전체가 그대로 보인다.
+    (function () {
+      var tabs = Array.prototype.slice.call(document.querySelectorAll('.faq-tabs [role="tab"]'));
+      var panel = document.getElementById('faq-panel');
+      var items = Array.prototype.slice.call(panel.querySelectorAll('details[data-cat]'));
+      function select(tab, focus) {
+        var filter = tab.dataset.filter;
+        tabs.forEach(function (t) {
+          var on = t === tab;
+          t.setAttribute('aria-selected', on ? 'true' : 'false');
+          t.tabIndex = on ? 0 : -1;
+        });
+        panel.setAttribute('aria-labelledby', tab.id);
+        items.forEach(function (d) {
+          var show = filter === 'all' || d.dataset.cat.split(' ').indexOf(filter) !== -1;
+          d.classList.remove('fade-in');
+          d.hidden = !show;
+          if (show) { void d.offsetWidth; d.classList.add('fade-in'); }
+        });
+        if (focus) tab.focus();
+      }
+      tabs.forEach(function (tab, i) {
+        tab.addEventListener('click', function () { select(tab, false); });
+        tab.addEventListener('keydown', function (e) {
+          var n = null;
+          if (e.key === 'ArrowRight') n = tabs[(i + 1) % tabs.length];
+          else if (e.key === 'ArrowLeft') n = tabs[(i - 1 + tabs.length) % tabs.length];
+          else if (e.key === 'Home') n = tabs[0];
+          else if (e.key === 'End') n = tabs[tabs.length - 1];
+          if (n) { e.preventDefault(); select(n, true); }
+        });
+      });
+    })();
   </script>
 </body>
 </html>
