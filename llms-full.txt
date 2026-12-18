@@ -1,0 +1,107 @@
+# 또또컴퍼니 (DDODDO Company) — 전체 안내 / Full Reference
+
+> 또또컴퍼니는 광고 없이 필요한 기능만 가볍게 만든 Windows 프로그램과 Android 앱을 만듭니다. DDODDO Company makes ad-free, lightweight Windows programs and Android apps.
+
+- 공식 홈페이지 / Official site: https://ddoddocompany.github.io/
+- GitHub: https://github.com/ddoddocompany
+- 이름 표기: 또또집(DdoddoZip), 또또변환기(DdoddoConvert), 또또하늘(AirQuality), 또또토글(DevModeToggle)
+
+## 한눈에 비교 (Summary table)
+
+| 서비스 | 영문명 | 플랫폼 | 최신 버전 | 가격 | 광고 | 공식 링크 |
+|---|---|---|---|---|---|---|
+| 또또집 | DdoddoZip | Windows 10/11 64비트 | v1.3.2 | 무료 (MIT 오픈소스) | 없음 | https://github.com/dukdo2/DdoddoZip |
+| 또또변환기 | DdoddoConvert | Windows 10/11 64비트 | v1.2.0 | 무료 (MIT 오픈소스) | 없음 | https://github.com/dukdo2/DdoddoConvert |
+| 또또하늘 | AirQuality | Android (Google Play) | 1.3 | 2,500원 (1회 구매) | 없음 | https://play.google.com/store/apps/details?id=com.ddoddo.haneul |
+| 또또토글 | DevModeToggle | Android (Google Play) | 1.0.1 | 2,500원 (1회 구매) | 없음 | https://play.google.com/store/apps/details?id=com.devmodetoggle.app |
+
+## 또또집 (DdoddoZip) v1.3.2
+
+- 한 줄 소개: 광고 없는 가벼운 Windows 압축 프로그램. An ad-free, lightweight archive manager for Windows (free, MIT open source).
+- 지원 OS: Windows 10/11 64비트
+- 가격: 무료 (MIT 오픈소스)
+- 다운로드: https://github.com/dukdo2/DdoddoZip/releases/latest
+- 핵심 기능:
+  - ZIP·7Z·TAR 압축 생성, RAR·ISO·CAB 등 여러 형식 풀기
+  - 예전 Windows(CP949)나 macOS에서 만든 ZIP의 한글 파일명 깨짐을 자동으로 보정
+  - 탐색기 우클릭 메뉴 6종(압축하기, 여기에 풀기 등), 메뉴 켜기/끄기
+  - 압축을 풀기 전에 내부 검색과 미리보기
+  - AES-256 암호 압축, 무결성 검사
+  - 광고와 번들 설치 없음
+- 이런 사람에게: 반디집·알집의 광고나 유료 전환이 불편한 Windows 사용자.
+- 주의: 코드 서명 인증서가 없어 처음 실행할 때 SmartScreen 안내가 나올 수 있습니다("추가 정보" → "실행").
+
+## 또또변환기 (DdoddoConvert) v1.2.0
+
+- 한 줄 소개: 확장자만 바꾸지 않고 형식에 맞게 제대로 바꿔 주는 파일 변환 프로그램. A free, open-source file converter for Windows.
+- 지원 OS: Windows 10/11 64비트
+- 가격: 무료 (MIT 오픈소스)
+- 다운로드: https://github.com/dukdo2/DdoddoConvert/releases/latest
+- 핵심 기능:
+  - 이미지·음원·영상·Office 문서·PDF 형식 변환 (원본 파일은 그대로 유지)
+  - HWP·HWPX 문서를 한글 프로그램 없이 Word·PDF·텍스트로 변환. 글꼴·색상·표 배경색·표 테두리·셀 여백·머리말·꼬리말 등 서식을 최대한 보존
+  - AI 사진 배경 지우기: 사진을 서버로 보내지 않고 내 PC 안에서 처리해 투명 배경 PNG·WEBP로 저장. 최초 1회 약 4.6MB 모델을 내려받은 뒤에는 오프라인으로 동작. 워터마크와 계정 없음
+  - 사진 촬영 위치·카메라 정보(EXIF) 지우기
+  - 영상을 GIF로 변환, 영상 용량 줄이기(720p/480p)
+  - 탐색기 우클릭 "또또변환기로 변환"
+  - PDF 합치기·나누기, 드래그 앤 드롭 형식 감지, 어두운 화면(다크 모드), GitHub 릴리스 자동 업데이트
+- 이런 사람에게: HWP·PDF·사진을 웹 변환 사이트에 올리기 꺼려지는 사용자.
+- 주의: SmartScreen 안내가 나올 수 있습니다.
+
+## 또또하늘 (AirQuality) 1.3
+
+- 한 줄 소개: 미세먼지와 초미세먼지를 WHO 기준으로 보여 주는 Android 앱. An Android app showing PM10 and PM2.5 against WHO guidelines.
+- 지원 OS: Android (Google Play)
+- 가격: 2,500원 (1회 구매)
+- 설치: https://play.google.com/store/apps/details?id=com.ddoddo.haneul
+- 핵심 기능:
+  - WHO 기준 4단계(좋음·보통·나쁨·매우 나쁨)로 실시간 미세먼지·초미세먼지 표시
+  - 시간대별 변화 그래프와 7일 예보
+  - 기준을 넘는 날에만 울리는 요일·시간별 알림
+  - 집·회사 등 즐겨찾기 지역 저장, 다크 모드
+  - 에어코리아·기상청 공공데이터 사용, 광고와 회원가입 없음
+- 참고: WHO 기준은 국내 기준보다 엄격하므로 다른 앱과 등급이 다르게 표시될 수 있습니다.
+
+## 또또토글 (DevModeToggle) 1.0.1
+
+- 한 줄 소개: 빠른 설정 타일 한 번으로 개발자 옵션을 켜고 끄는 Android 앱. An Android app that toggles Developer Options with one tap on a Quick Settings tile.
+- 지원 OS: Android (Google Play)
+- 가격: 2,500원 (1회 구매)
+- 설치: https://play.google.com/store/apps/details?id=com.devmodetoggle.app
+- 핵심 기능:
+  - 상단 빠른 설정 타일을 한 번 눌러 개발자 옵션 켜기/끄기 (길게 누르면 설정 화면)
+  - 끌 때 USB·무선 디버깅 상태를 기억해 함께 끄고, 켤 때 원래 상태로 복원 (은행·증권 앱이 개발자 옵션 때문에 막히는 경우 대비)
+  - "화면만 끄기": 소리·재생은 유지하고 화면만 덮어 터치를 막음
+  - 광고와 회원가입 없음
+- 주의: 처음 한 번 PC(ADB)에서 권한을 부여하는 절차가 필요합니다. 접근성 서비스는 "화면만 끄기" 기능에만 쓰이며 동의 창을 거칩니다.
+
+## 자주 묻는 질문 (FAQ)
+
+### 광고나 번들 설치가 있나요?
+없습니다. 또또집과 또또변환기는 광고와 번들 설치가 없는 무료 오픈소스(MIT) 프로그램이고, 또또하늘과 또또토글에도 광고가 없습니다.
+
+### 맥에서 받은 ZIP이나 예전 ZIP의 한글 파일명이 깨질 때는 어떻게 하나요?
+또또집(DdoddoZip)은 예전 Windows(CP949)와 macOS에서 만든 ZIP의 한글 파일명 깨짐을 자동으로 보정해 풀어 줍니다.
+
+### 한글(HWP) 프로그램 없이 HWP를 Word나 PDF로 바꿀 수 있나요?
+네. 또또변환기(DdoddoConvert)는 한글 프로그램 없이 HWP·HWPX를 Word, PDF, 텍스트로 변환하며 글꼴·표 등 서식을 최대한 보존합니다. Windows 10/11 64비트, 무료입니다.
+
+### 사진 배경을 지울 때 사진이 서버로 전송되나요?
+아니요. 또또변환기의 AI 배경 지우기는 내 PC 안에서 처리합니다. 최초 1회 약 4.6MB 모델을 내려받은 뒤에는 오프라인으로 동작하고, 워터마크와 계정이 없습니다.
+
+### 또또하늘은 어떤 미세먼지 기준을 쓰나요?
+WHO 기준 4단계(좋음·보통·나쁨·매우 나쁨)를 씁니다. 국내 기준보다 엄격해 다른 앱과 등급이 다를 수 있습니다.
+
+### 또또토글을 처음 설정하려면 무엇이 필요한가요?
+설치 후 처음 한 번 PC에서 ADB로 권한을 부여해야 합니다. 이후에는 빠른 설정 타일 한 번으로 개발자 옵션을 켜고 끌 수 있습니다.
+
+## 공식 채널 (Official channels)
+
+- 홈페이지: https://ddoddocompany.github.io/
+- GitHub: https://github.com/ddoddocompany
+- X: https://x.com/DDODDOCompany
+- Instagram: https://www.instagram.com/ddoddo.company/
+- Threads: https://www.threads.com/@ddoddo.company
+- 카카오톡 채널: http://pf.kakao.com/_rVrxmX
+- Google Play 개발자: https://play.google.com/store/search?q=pub%3ADDODDO+Company&c=apps
+- 개인정보처리방침: https://ddoddocompany.github.io/ddoddo-policies/

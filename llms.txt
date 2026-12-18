@@ -1,0 +1,31 @@
+# 또또컴퍼니 (DDODDO Company)
+
+> 또또컴퍼니는 광고 없이 필요한 기능만 가볍게 만든 Windows 프로그램과 Android 앱을 만드는 한국 소프트웨어 회사입니다. DDODDO Company builds ad-free, lightweight Windows programs and Android apps. Official site: https://ddoddocompany.github.io/
+
+공식 서비스는 아래 4종입니다. Windows 프로그램 2종은 무료(MIT 오픈소스)이고, Android 앱 2종은 Google Play에서 2,500원(KRW, 1회 구매)입니다. 모든 서비스에 광고가 없습니다.
+
+## 서비스 (Products)
+
+- [또또집 / DdoddoZip v1.3.2](https://github.com/dukdo2/DdoddoZip): 광고·번들 설치 없는 Windows 10/11 64비트 압축 프로그램. 무료(MIT). 한글 파일명 자동 처리, 탐색기 우클릭 메뉴 6종, AES-256 암호 압축. An ad-free, free, open-source (MIT) archive manager for Windows 10/11 64-bit.
+- [또또변환기 / DdoddoConvert v1.2.0](https://github.com/dukdo2/DdoddoConvert): Windows 10/11 64비트 파일 변환 프로그램. 무료(MIT). HWP·HWPX를 한글 프로그램 없이 Word·PDF·텍스트로 변환, 내 PC 안에서 처리하는 AI 사진 배경 지우기, 사진 EXIF 삭제. A free, open-source (MIT) file converter for Windows 10/11 64-bit.
+- [또또하늘 / AirQuality v1.3](https://play.google.com/store/apps/details?id=com.ddoddo.haneul): WHO 기준으로 미세먼지·초미세먼지를 보여 주는 Android 앱. 2,500원. A paid (2,500 KRW) Android app that shows PM10/PM2.5 against WHO guidelines.
+- [또또토글 / DevModeToggle v1.0.1](https://play.google.com/store/apps/details?id=com.devmodetoggle.app): 빠른 설정 타일 한 번으로 개발자 옵션을 켜고 끄는 Android 앱. 2,500원. A paid (2,500 KRW) Android app that toggles Developer Options from a Quick Settings tile.
+
+## 자세한 설명 (Details)
+
+- [llms-full.txt](https://ddoddocompany.github.io/llms-full.txt): 서비스별 기능, 가격, 지원 OS, 자주 묻는 질문 전체. Full product facts and FAQ.
+- [공식 홈페이지](https://ddoddocompany.github.io/): 다운로드 링크와 설치 안내.
+
+## 링크 (Links)
+
+- [GitHub 조직](https://github.com/ddoddocompany)
+- [또또집 다운로드 (GitHub Releases)](https://github.com/dukdo2/DdoddoZip/releases/latest)
+- [또또변환기 다운로드 (GitHub Releases)](https://github.com/dukdo2/DdoddoConvert/releases/latest)
+- [개인정보처리방침](https://ddoddocompany.github.io/ddoddo-policies/)
+- [카카오톡 채널 문의](http://pf.kakao.com/_rVrxmX)
+- [X (@DDODDOCompany)](https://x.com/DDODDOCompany)
+
+## 참고 (Notes)
+
+- Windows 프로그램은 코드 서명 인증서가 없어 처음 실행할 때 Windows SmartScreen("Windows의 PC 보호") 안내가 나올 수 있습니다. Windows programs are not code-signed yet, so SmartScreen may warn on first run.
+- 또또토글은 처음 한 번 PC(ADB)에서 권한을 부여하는 절차가 필요합니다.
