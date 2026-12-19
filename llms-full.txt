@@ -10,12 +10,12 @@
 
 | 서비스 | 영문명 | 플랫폼 | 최신 버전 | 가격 | 광고 | 공식 링크 |
 |---|---|---|---|---|---|---|
-| 또또집 | DdoddoZip | Windows 10/11 64비트 | v1.3.2 | 무료 (MIT 오픈소스) | 없음 | https://github.com/dukdo2/DdoddoZip |
-| 또또변환기 | DdoddoConvert | Windows 10/11 64비트 | v1.2.0 | 무료 (MIT 오픈소스) | 없음 | https://github.com/dukdo2/DdoddoConvert |
+| 또또집 | DdoddoZip | Windows 10/11 64비트 | v1.3.3 | 무료 (MIT 오픈소스) | 없음 | https://github.com/dukdo2/DdoddoZip |
+| 또또변환기 | DdoddoConvert | Windows 10/11 64비트 | v1.4.0 | 무료 (MIT 오픈소스) | 없음 | https://github.com/dukdo2/DdoddoConvert |
 | 또또하늘 | AirQuality | Android (Google Play) | 1.3 | 2,500원 (1회 구매) | 없음 | https://play.google.com/store/apps/details?id=com.ddoddo.haneul |
 | 또또토글 | DevModeToggle | Android (Google Play) | 1.0.1 | 2,500원 (1회 구매) | 없음 | https://play.google.com/store/apps/details?id=com.devmodetoggle.app |
 
-## 또또집 (DdoddoZip) v1.3.2
+## 또또집 (DdoddoZip) v1.3.3
 
 - 한 줄 소개: 광고 없는 가벼운 Windows 압축 프로그램. An ad-free, lightweight archive manager for Windows (free, MIT open source).
 - 지원 OS: Windows 10/11 64비트
@@ -27,11 +27,12 @@
   - 탐색기 우클릭 메뉴 6종(압축하기, 여기에 풀기 등), 메뉴 켜기/끄기
   - 압축을 풀기 전에 내부 검색과 미리보기
   - AES-256 암호 압축, 무결성 검사
+  - 5개 언어 화면: 한국어·English·简体中文·Español·日本語
   - 광고와 번들 설치 없음
 - 이런 사람에게: 반디집·알집의 광고나 유료 전환이 불편한 Windows 사용자.
 - 주의: 코드 서명 인증서가 없어 처음 실행할 때 SmartScreen 안내가 나올 수 있습니다("추가 정보" → "실행").
 
-## 또또변환기 (DdoddoConvert) v1.2.0
+## 또또변환기 (DdoddoConvert) v1.4.0
 
 - 한 줄 소개: 확장자만 바꾸지 않고 형식에 맞게 제대로 바꿔 주는 파일 변환 프로그램. A free, open-source file converter for Windows.
 - 지원 OS: Windows 10/11 64비트
@@ -43,6 +44,10 @@
   - AI 사진 배경 지우기: 사진을 서버로 보내지 않고 내 PC 안에서 처리해 투명 배경 PNG·WEBP로 저장. 최초 1회 약 4.6MB 모델을 내려받은 뒤에는 오프라인으로 동작. 워터마크와 계정 없음
   - 사진 촬영 위치·카메라 정보(EXIF) 지우기
   - 영상을 GIF로 변환, 영상 용량 줄이기(720p/480p)
+  - 변환 프리셋: 자주 쓰는 변환 설정을 저장해 두고 한 번 눌러 불러오기. 사진 용량 줄이기, 투명 배경 PNG, 작은 영상 720p 추천 프리셋 포함
+  - 저장 폴더 자동 열기: 변환이 끝나면 결과 폴더를 바로 열어 주는 옵션
+  - 사진 화질 3단계: 고품질·균형·용량 절약 중 선택, 같은 형식으로 용량만 줄이는 변환도 가능
+  - 한국어·English 화면: 창 아래쪽 [언어] 메뉴에서 시스템·한국어·English를 다시 켜지 않고 바로 전환
   - 탐색기 우클릭 "또또변환기로 변환"
   - PDF 합치기·나누기, 드래그 앤 드롭 형식 감지, 어두운 화면(다크 모드), GitHub 릴리스 자동 업데이트
 - 이런 사람에게: HWP·PDF·사진을 웹 변환 사이트에 올리기 꺼려지는 사용자.
@@ -89,6 +94,12 @@
 ### 사진 배경을 지울 때 사진이 서버로 전송되나요?
 아니요. 또또변환기의 AI 배경 지우기는 내 PC 안에서 처리합니다. 최초 1회 약 4.6MB 모델을 내려받은 뒤에는 오프라인으로 동작하고, 워터마크와 계정이 없습니다.
 
+### 자주 쓰는 변환 설정을 저장해 둘 수 있나요?
+네. 또또변환기의 변환 프리셋은 자주 쓰는 변환 설정을 저장해 두고 한 번 눌러 불러올 수 있습니다. 사진 용량 줄이기, 투명 배경 PNG, 작은 영상 720p 같은 추천 프리셋도 들어 있습니다.
+
+### 프로그램 화면을 영어로도 쓸 수 있나요?
+네. 또또변환기는 창 아래쪽 [언어] 메뉴에서 시스템·한국어·English를 다시 켜지 않고 바로 바꿀 수 있습니다. 또또집은 한국어·English·简体中文·Español·日本語 화면을 지원합니다.
+
 ### 또또하늘은 어떤 미세먼지 기준을 쓰나요?
 WHO 기준 4단계(좋음·보통·나쁨·매우 나쁨)를 씁니다. 국내 기준보다 엄격해 다른 앱과 등급이 다를 수 있습니다.
 
@@ -98,6 +109,7 @@ WHO 기준 4단계(좋음·보통·나쁨·매우 나쁨)를 씁니다. 국내 �
 ## 공식 채널 (Official channels)
 
 - 홈페이지: https://ddoddocompany.github.io/
+- 자주 묻는 질문: https://ddoddocompany.github.io/faq.html
 - GitHub: https://github.com/ddoddocompany
 - X: https://x.com/DDODDOCompany
 - Instagram: https://www.instagram.com/ddoddo.company/

@@ -6,14 +6,15 @@
 
 ## 서비스 (Products)
 
-- [또또집 / DdoddoZip v1.3.2](https://github.com/dukdo2/DdoddoZip): 광고·번들 설치 없는 Windows 10/11 64비트 압축 프로그램. 무료(MIT). 한글 파일명 자동 처리, 탐색기 우클릭 메뉴 6종, AES-256 암호 압축. An ad-free, free, open-source (MIT) archive manager for Windows 10/11 64-bit.
-- [또또변환기 / DdoddoConvert v1.2.0](https://github.com/dukdo2/DdoddoConvert): Windows 10/11 64비트 파일 변환 프로그램. 무료(MIT). HWP·HWPX를 한글 프로그램 없이 Word·PDF·텍스트로 변환, 내 PC 안에서 처리하는 AI 사진 배경 지우기, 사진 EXIF 삭제. A free, open-source (MIT) file converter for Windows 10/11 64-bit.
+- [또또집 / DdoddoZip v1.3.3](https://github.com/dukdo2/DdoddoZip): 광고·번들 설치 없는 Windows 10/11 64비트 압축 프로그램. 무료(MIT). 한글 파일명 자동 처리, 탐색기 우클릭 메뉴 6종, AES-256 암호 압축, 5개 언어 화면(한국어·English·简体中文·Español·日本語). An ad-free, free, open-source (MIT) archive manager for Windows 10/11 64-bit.
+- [또또변환기 / DdoddoConvert v1.4.0](https://github.com/dukdo2/DdoddoConvert): Windows 10/11 64비트 파일 변환 프로그램. 무료(MIT). HWP·HWPX를 한글 프로그램 없이 Word·PDF·텍스트로 변환, 내 PC 안에서 처리하는 AI 사진 배경 지우기, 사진 EXIF 삭제, 변환 프리셋, 저장 폴더 자동 열기, 사진 화질 3단계, 한국어·English 화면 전환. A free, open-source (MIT) file converter for Windows 10/11 64-bit.
 - [또또하늘 / AirQuality v1.3](https://play.google.com/store/apps/details?id=com.ddoddo.haneul): WHO 기준으로 미세먼지·초미세먼지를 보여 주는 Android 앱. 2,500원. A paid (2,500 KRW) Android app that shows PM10/PM2.5 against WHO guidelines.
 - [또또토글 / DevModeToggle v1.0.1](https://play.google.com/store/apps/details?id=com.devmodetoggle.app): 빠른 설정 타일 한 번으로 개발자 옵션을 켜고 끄는 Android 앱. 2,500원. A paid (2,500 KRW) Android app that toggles Developer Options from a Quick Settings tile.
 
 ## 자세한 설명 (Details)
 
 - [llms-full.txt](https://ddoddocompany.github.io/llms-full.txt): 서비스별 기능, 가격, 지원 OS, 자주 묻는 질문 전체. Full product facts and FAQ.
+- [자주 묻는 질문](https://ddoddocompany.github.io/faq.html): 제품별 질문과 답변.
 - [공식 홈페이지](https://ddoddocompany.github.io/): 다운로드 링크와 설치 안내.
 
 ## 링크 (Links)
