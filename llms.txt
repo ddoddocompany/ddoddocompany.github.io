@@ -6,10 +6,10 @@
 
 ## 서비스 (Products)
 
-- [또또집 / DdoddoZip v1.4.0](https://github.com/dukdo2/DdoddoZip): 광고·번들 설치 없는 Windows 10/11 64비트 압축 프로그램. 무료(MIT). 한글 파일명 자동 처리, 탐색기 우클릭 메뉴 6종, AES-256 암호 압축, 분할 압축(.z01·.001) 누락 조각 번호 안내, 암호 오입력 시 바로 재입력, 대용량 작업 남은 시간 표시, 5개 언어 화면(한국어·English·简体中文·Español·日本語). An ad-free, free, open-source (MIT) archive manager for Windows 10/11 64-bit.
+- [또또집 / DdoddoZip v1.5.0](https://github.com/dukdo2/DdoddoZip): 광고·번들 설치 없는 Windows 10/11 64비트 압축 프로그램. 무료(MIT). 한글 파일명 자동 처리, 탐색기 우클릭 메뉴 6종, 폴더 트리 드래그 풀기, 압축 안 SHA-256·MD5 해시 확인, AES-256 암호 압축, 분할 압축(.z01·.001) 누락 조각 번호 안내, 암호 오입력 시 바로 재입력, 대용량 작업 남은 시간 표시, 5개 언어 화면(한국어·English·简体中文·Español·日本語). An ad-free, free, open-source (MIT) archive manager for Windows 10/11 64-bit.
 - [또또변환기 / DdoddoConvert v1.4.0](https://github.com/dukdo2/DdoddoConvert): Windows 10/11 64비트 파일 변환 프로그램. 무료(MIT). HWP·HWPX를 한글 프로그램 없이 Word·PDF·텍스트로 변환, 내 PC 안에서 처리하는 AI 사진 배경 지우기, 사진 EXIF 삭제, 변환 프리셋, 저장 폴더 자동 열기, 사진 화질 3단계, 한국어·English 화면 전환. A free, open-source (MIT) file converter for Windows 10/11 64-bit.
-- [또또PDF리더 / DdoddoPDF v0.1.0](https://github.com/ddoddocompany/DdoddoPDF): 광고 없이 가볍고 빠른 Windows 10/11 64비트 PDF·마크다운(.md) 문서 뷰어. 무료(MIT). PDF 멀티 탭·목차·찾기·발표 모드, 한글이 깨지지 않는 마크다운 보기, 어두운 화면(시스템·밝게·어둡게), .NET 별도 설치 없는 설치 파일과 무설치 포터블 ZIP. A free, ad-free PDF and Markdown viewer for Windows 10/11 64-bit.
-- [또또하늘 / AirQuality v1.3](https://play.google.com/store/apps/details?id=com.ddoddo.haneul): WHO 기준으로 미세먼지·초미세먼지를 보여 주는 Android 앱. 2,500원. A paid (2,500 KRW) Android app that shows PM10/PM2.5 against WHO guidelines.
+- [또또PDF리더 / DdoddoPDF v0.2.0](https://github.com/ddoddocompany/DdoddoPDF): 광고 없이 가볍고 빠른 Windows 10/11 64비트 PDF·마크다운(.md) 문서 뷰어. 무료(MIT). PDF 멀티 탭·형광펜·메모(원본 유지)·목차·찾기·발표 모드, 한글이 깨지지 않는 마크다운 보기(검색 전체 강조·내부 .md 링크 열기), 어두운 화면(시스템·밝게·어둡게), .NET 별도 설치 없는 설치 파일과 무설치 포터블 ZIP. A free, ad-free PDF and Markdown viewer with non-destructive highlights and notes for Windows 10/11 64-bit.
+- [또또하늘 / AirQuality v1.4](https://play.google.com/store/apps/details?id=com.ddoddo.haneul): WHO 기준으로 미세먼지·초미세먼지를 보여 주는 Android 앱. 2,500원. 태블릿·폴더블 2분할 화면 지원. A paid (2,500 KRW) Android app that shows PM10/PM2.5 against WHO guidelines with tablet/foldable two-pane support.
 - [또또토글 / DevModeToggle v1.1](https://play.google.com/store/apps/details?id=com.devmodetoggle.app): 빠른 설정 타일 한 번으로 개발자 옵션을 켜고 끄는 Android 앱. 2,500원. 카드 화면과 어두운 화면, PC 연결 없이도 타일로 개발자 옵션 설정 화면 바로 열기. A paid (2,500 KRW) Android app that toggles Developer Options from a Quick Settings tile.
 
 ## 자세한 설명 (Details)
