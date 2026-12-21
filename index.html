@@ -10,7 +10,7 @@
   <meta property="og:title" content="또또컴퍼니 (DDODDO Company)" />
   <meta property="og:description" content="광고 없는 Windows 프로그램과 모바일 앱" />
   <meta property="og:url" content="https://ddoddocompany.github.io/" />
-  <meta property="og:image" content="https://ddoddocompany.github.io/og.png?v=20261220b" />
+  <meta property="og:image" content="https://ddoddocompany.github.io/og.png?v=20261221" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:type" content="image/png" />
@@ -21,9 +21,9 @@
   <meta name="twitter:site" content="@DDODDOCompany" />
   <meta name="twitter:title" content="또또컴퍼니 (DDODDO Company)" />
   <meta name="twitter:description" content="광고 없는 Windows 프로그램과 모바일 앱" />
-  <meta name="twitter:image" content="https://ddoddocompany.github.io/og.png?v=20261220b" />
+  <meta name="twitter:image" content="https://ddoddocompany.github.io/og.png?v=20261221" />
   <link rel="canonical" href="https://ddoddocompany.github.io/" />
-  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="icon" type="image/png" href="favicon.png?v=20261221" />
   <link rel="apple-touch-icon" href="favicon.png" />
   <meta name="theme-color" content="#0d9488" />
   <script type="application/ld+json">
@@ -228,12 +228,7 @@
     .nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 64px; }
     .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.15rem; letter-spacing: -0.02em; white-space: nowrap; }
     .brand small { font-weight: 600; font-size: 0.78rem; color: var(--text-muted); letter-spacing: 0.02em; }
-    .logo { display: grid; grid-template-columns: repeat(3, 6px); grid-template-rows: repeat(3, 6px); gap: 2px; }
-    .logo span { border-radius: 1.5px; }
-    .logo .a { background: var(--mint-light); }
-    .logo .b { background: var(--mint); }
-    .logo .c { background: var(--teal); }
-    .logo .d { background: var(--teal-dark); }
+    .logo { display: block; flex: none; width: 47px; height: 9px; }
     .nav-links { display: flex; align-items: center; gap: 4px; font-size: 0.92rem; font-weight: 600; color: var(--text-body); }
     .nav-links a { padding: 8px 12px; border-radius: 8px; transition: background 0.15s, color 0.15s; }
     .nav-links a:hover { background: var(--bg-soft); color: var(--teal-dark); }
@@ -434,11 +429,12 @@
   <header>
     <div class="wrap nav">
       <a href="#" class="brand" aria-label="또또컴퍼니 처음으로">
-        <span class="logo" aria-hidden="true">
-          <span></span><span class="a"></span><span class="b"></span>
-          <span class="b"></span><span class="c"></span><span></span>
-          <span class="c"></span><span class="d"></span><span class="b"></span>
-        </span>
+        <svg class="logo" viewBox="0 0 512 98" aria-hidden="true" focusable="false">
+          <defs><linearGradient id="logo-g" gradientUnits="userSpaceOnUse" x1="0" y1="98" x2="512" y2="0">
+            <stop offset="0" stop-color="#166770"/><stop offset="0.35" stop-color="#1F8D80"/><stop offset="0.7" stop-color="#27A48C"/><stop offset="1" stop-color="#2BA08C"/>
+          </linearGradient></defs>
+          <path fill="url(#logo-g)" d="M0 0h98v98H0zM138 0h98v98h-98zM276 0h98v98h-98zM414 0h98v98h-98z"/>
+        </svg>
         또또컴퍼니 <small>DDODDO Company</small>
       </a>
       <nav class="nav-links" aria-label="주 메뉴">
