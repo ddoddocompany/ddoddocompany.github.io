@@ -38,7 +38,7 @@
       "name": "광고나 번들 설치가 있나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "없어요. 또또집, 또또변환기, 또또PDF리더는 광고와 번들 설치가 없는 무료 Windows 프로그램이고, 또또하늘과 또또토글에도 광고가 없어요. 회원 가입도 필요 없어요."
+        "text": "없어요. 또또집, 또또변환기, 또또PDF리더, 또또캡처는 광고와 번들 설치가 없는 무료 Windows 프로그램이고, 또또하늘과 또또토글에도 광고가 없어요. 회원 가입도 필요 없어요."
       }
     },
     {
@@ -54,7 +54,7 @@
       "name": "프로그램과 앱은 어디서 받나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Windows 프로그램(또또집, 또또변환기, 또또PDF리더)은 이 홈페이지의 설치 파일 받기 버튼으로 GitHub에서 받아요. 안드로이드 앱(또또하늘, 또또토글, Gangchi and Sharks!)은 Google Play에서 받아요."
+        "text": "Windows 프로그램(또또집, 또또변환기, 또또PDF리더, 또또캡처)은 이 홈페이지의 설치 파일 받기 버튼으로 GitHub에서 받아요. 안드로이드 앱(또또하늘, 또또토글, Gangchi and Sharks!)은 Google Play에서 받아요."
       }
     },
     {
@@ -62,7 +62,7 @@
       "name": "무료인가요, 유료인가요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "또또집, 또또변환기, 또또PDF리더, Gangchi and Sharks!는 무료예요. 또또하늘과 또또토글은 Google Play에서 2,500원이에요."
+        "text": "또또집, 또또변환기, 또또PDF리더, 또또캡처, Gangchi and Sharks!는 무료예요. 또또하늘과 또또토글은 Google Play에서 2,500원이에요."
       }
     },
     {
@@ -70,7 +70,7 @@
       "name": "또또컴퍼니 PC 프로그램은 맥(macOS)이나 리눅스에서도 쓸 수 있나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "현재 또또집, 또또변환기, 또또PDF리더는 64비트 Windows 10과 Windows 11 전용이에요. macOS와 리눅스 버전은 아직 지원하지 않아요. 모바일 앱(또또하늘, 또또토글)은 현재 Android 전용이며 iOS는 추후 공개 예정이에요."
+        "text": "현재 또또집, 또또변환기, 또또PDF리더, 또또캡처는 64비트 Windows 10과 Windows 11 전용이에요. macOS와 리눅스 버전은 아직 지원하지 않아요. 모바일 앱(또또하늘, 또또토글)은 현재 Android 전용이며 iOS는 추후 공개 예정이에요."
       }
     },
     {
@@ -239,6 +239,22 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "네. 또또PDF리더(v0.2.1 이상)는 고해상도 모니터에서 글자와 버튼이 작아 보이지 않도록 글자 크기와 여백을 키웠고, 어두운 화면에서도 확대 비율·목차·버튼 글자가 또렷하게 보이도록 대비를 다듬었어요. 원본을 건드리지 않는 형광펜(Ctrl+H)·메모와 긴 목차 제목 자동 줄바꿈도 지원해요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "또또캡처는 어떤 캡처와 편집 기능을 지원하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "또또캡처(DdoddoCapture v1.0.0)는 PrtSc 키 하나로 자유 영역(사각형·자유형), 창 선택, 전체 화면, 현재 모니터를 캡처해 바로 클립보드에 복사해요. 화살표·사각형·형광펜·고속 모자이크·번호 배지(1,2,3)·글자 라벨·자르기 7종 편집 도구, 100단계 되돌리기, 화면에 항상 위 고정(핀), 최근 1-100장 보관함을 지원하고 .NET 별도 설치 없이 설치 파일이나 무설치 ZIP으로 쓸 수 있어요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "또또하늘은 홈 화면 위젯도 지원하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 또또하늘(v1.5 이상)은 2×1·4×1 크기 조절이 되는 홈 화면 위젯을 지원해요. 앱을 열지 않고도 초미세먼지·미세먼지 수치, 오늘 기온, 등급별 배경색을 바로 보고 새로고침할 수 있어요."
       }
     },
     {
@@ -458,29 +474,30 @@
           <button type="button" role="tab" id="faq-tab-ddoddozip" aria-selected="false" aria-controls="faq-panel" tabindex="-1" data-filter="ddoddozip">또또집</button>
           <button type="button" role="tab" id="faq-tab-ddoddoconvert" aria-selected="false" aria-controls="faq-panel" tabindex="-1" data-filter="ddoddoconvert">또또변환기</button>
           <button type="button" role="tab" id="faq-tab-ddoddopdf" aria-selected="false" aria-controls="faq-panel" tabindex="-1" data-filter="ddoddopdf">또또PDF리더</button>
+          <button type="button" role="tab" id="faq-tab-ddoddocapture" aria-selected="false" aria-controls="faq-panel" tabindex="-1" data-filter="ddoddocapture">또또캡처</button>
           <button type="button" role="tab" id="faq-tab-airquality" aria-selected="false" aria-controls="faq-panel" tabindex="-1" data-filter="airquality">또또하늘</button>
           <button type="button" role="tab" id="faq-tab-devmodetoggle" aria-selected="false" aria-controls="faq-panel" tabindex="-1" data-filter="devmodetoggle">또또토글</button>
         </div>
         <div class="faq-list" id="faq-panel" role="tabpanel" aria-labelledby="faq-tab-all">
           <details data-cat="common">
             <summary>광고나 번들 설치가 있나요?</summary>
-            <p class="answer">없어요. 또또집, 또또변환기, 또또PDF리더는 광고와 번들 설치가 없는 무료 Windows 프로그램이고, 또또하늘과 또또토글에도 광고가 없어요. 회원 가입도 필요 없어요.</p>
+            <p class="answer">없어요. 또또집, 또또변환기, 또또PDF리더, 또또캡처는 광고와 번들 설치가 없는 무료 Windows 프로그램이고, 또또하늘과 또또토글에도 광고가 없어요. 회원 가입도 필요 없어요.</p>
           </details>
-          <details data-cat="common ddoddozip ddoddoconvert ddoddopdf">
+          <details data-cat="common ddoddozip ddoddoconvert ddoddopdf ddoddocapture">
             <summary>처음 실행할 때 파란 경고 창이 뜨는데 어떻게 하나요?</summary>
             <p class="answer">아직 코드 서명 인증서가 없어서 처음 실행할 때 Windows의 PC 보호(SmartScreen) 창이 뜰 수 있어요. 홈페이지 버튼으로 받은 파일인지 확인한 뒤, 창에서 <b>추가 정보</b>를 누르고 새로 나타난 <b>실행</b> 버튼을 눌러 주세요. 한 번 실행한 뒤에는 보통 다시 뜨지 않아요.</p>
           </details>
           <details data-cat="common">
             <summary>프로그램과 앱은 어디서 받나요?</summary>
-            <p class="answer">Windows 프로그램(또또집, 또또변환기, 또또PDF리더)은 이 홈페이지의 <b>설치 파일 받기</b> 버튼으로 GitHub에서 받아요. 안드로이드 앱(또또하늘, 또또토글, Gangchi and Sharks!)은 Google Play에서 받아요.</p>
+            <p class="answer">Windows 프로그램(또또집, 또또변환기, 또또PDF리더, 또또캡처)은 이 홈페이지의 <b>설치 파일 받기</b> 버튼으로 GitHub에서 받아요. 안드로이드 앱(또또하늘, 또또토글, Gangchi and Sharks!)은 Google Play에서 받아요.</p>
           </details>
           <details data-cat="common">
             <summary>무료인가요, 유료인가요?</summary>
-            <p class="answer">또또집, 또또변환기, 또또PDF리더, Gangchi and Sharks!는 무료예요. 또또하늘과 또또토글은 Google Play에서 2,500원이에요.</p>
+            <p class="answer">또또집, 또또변환기, 또또PDF리더, 또또캡처, Gangchi and Sharks!는 무료예요. 또또하늘과 또또토글은 Google Play에서 2,500원이에요.</p>
           </details>
-          <details data-cat="common ddoddozip ddoddoconvert ddoddopdf">
+          <details data-cat="common ddoddozip ddoddoconvert ddoddopdf ddoddocapture">
             <summary>또또컴퍼니 PC 프로그램은 맥(macOS)이나 리눅스에서도 쓸 수 있나요?</summary>
-            <p class="answer">현재 또또집, 또또변환기, 또또PDF리더는 64비트 Windows 10과 Windows 11 전용이에요. macOS와 리눅스 버전은 아직 지원하지 않아요. 모바일 앱(또또하늘, 또또토글)은 현재 Android 전용이며 iOS는 추후 공개 예정이에요.</p>
+            <p class="answer">현재 또또집, 또또변환기, 또또PDF리더, 또또캡처는 64비트 Windows 10과 Windows 11 전용이에요. macOS와 리눅스 버전은 아직 지원하지 않아요. 모바일 앱(또또하늘, 또또토글)은 현재 Android 전용이며 iOS는 추후 공개 예정이에요.</p>
           </details>
           <details data-cat="ddoddozip">
             <summary>맥에서 받은 ZIP 파일의 한글 파일명이 깨질 때는 어떻게 하나요?</summary>
@@ -565,6 +582,14 @@
           <details data-cat="ddoddopdf">
             <summary>QHD·4K 고해상도 모니터나 어두운 화면에서도 PDF·마크다운이 잘 보이나요?</summary>
             <p class="answer">네. 또또PDF리더(v0.2.1 이상)는 고해상도 모니터에서 글자와 버튼이 작아 보이지 않도록 글자 크기와 여백을 키웠고, 어두운 화면에서도 확대 비율·목차·버튼 글자가 또렷하게 보이도록 대비를 다듬었어요. 원본을 건드리지 않는 형광펜(Ctrl+H)·메모와 긴 목차 제목 자동 줄바꿈도 지원해요.</p>
+          </details>
+          <details data-cat="ddoddocapture">
+            <summary>또또캡처는 어떤 캡처와 편집 기능을 지원하나요?</summary>
+            <p class="answer">또또캡처(DdoddoCapture v1.0.0)는 PrtSc 키 하나로 자유 영역(사각형·자유형), 창 선택, 전체 화면, 현재 모니터를 캡처해 바로 클립보드에 복사해요. 화살표·사각형·형광펜·고속 모자이크·번호 배지(1,2,3)·글자 라벨·자르기 7종 편집 도구, 100단계 되돌리기, 화면에 항상 위 고정(핀), 최근 1-100장 보관함을 지원하고 .NET 별도 설치 없이 설치 파일이나 무설치 ZIP으로 쓸 수 있어요.</p>
+          </details>
+          <details data-cat="airquality">
+            <summary>또또하늘은 홈 화면 위젯도 지원하나요?</summary>
+            <p class="answer">네. 또또하늘(v1.5 이상)은 2×1·4×1 크기 조절이 되는 홈 화면 위젯을 지원해요. 앱을 열지 않고도 초미세먼지·미세먼지 수치, 오늘 기온, 등급별 배경색을 바로 보고 새로고침할 수 있어요.</p>
           </details>
           <details data-cat="airquality">
             <summary>또또하늘은 어떤 미세먼지 기준을 쓰나요?</summary>

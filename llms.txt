@@ -2,15 +2,16 @@
 
 > 또또컴퍼니는 광고 없이 필요한 기능만 가볍게 만든 Windows 프로그램과 Android 앱을 만드는 한국 소프트웨어 회사입니다. DDODDO Company builds ad-free, lightweight Windows programs and Android apps. Official site: https://ddoddocompany.github.io/
 
-공식 서비스는 아래 5종입니다. Windows 프로그램 3종은 무료(MIT 오픈소스)이고, Android 앱 2종은 Google Play에서 2,500원(KRW, 1회 구매)입니다. 모든 서비스에 광고가 없습니다.
+공식 서비스는 아래 6종입니다. Windows 프로그램 4종은 무료(MIT 오픈소스)이고, Android 앱 2종은 Google Play에서 2,500원(KRW, 1회 구매)입니다. 모든 서비스에 광고가 없습니다.
 
 ## 서비스 (Products)
 
 - [또또집 / DdoddoZip v1.6.0](https://github.com/dukdo2/DdoddoZip): 광고·번들 설치 없는 Windows 10/11 64비트 압축 프로그램. 무료(MIT). 한글 파일명 자동 처리, 탐색기 우클릭 메뉴 6종, 폴더 트리 드래그 풀기, 압축 안 SHA-256·MD5 해시 확인, AES-256 암호 압축, 분할 압축(.001·.002) 생성(10MB·25MB·100MB·700MB·4GB·직접 입력)·열기·누락 조각 안내, 암호 오입력 시 바로 재입력, 대용량 작업 남은 시간 표시, 5개 언어 화면(한국어·English·简体中文·Español·日本語). An ad-free, free, open-source (MIT) archive manager for Windows 10/11 64-bit.
 - [또또변환기 / DdoddoConvert v1.5.0](https://github.com/dukdo2/DdoddoConvert): Windows 10/11 64비트 파일 변환 프로그램. 무료(MIT). HWP·HWPX를 한글 프로그램 없이 Word·PDF·텍스트로 변환, 내 PC 안에서 처리하는 AI 사진 배경 지우기, 사진 EXIF 삭제, 그림 크기 일괄 조절(1920·1280·800px, 비율 유지·미확대)과 변환 완료 용량 절감 요약, 변환 프리셋, 저장 폴더 자동 열기, 사진 화질 3단계, 한국어·English 화면 전환. A free, open-source (MIT) file converter for Windows 10/11 64-bit.
 - [또또PDF리더 / DdoddoPDF v0.2.1](https://github.com/ddoddocompany/DdoddoPDF): 광고 없이 가볍고 빠른 Windows 10/11 64비트 PDF·마크다운(.md) 문서 뷰어. 무료(MIT). PDF 멀티 탭·형광펜·메모(원본 유지)·목차(긴 제목 줄바꿈·너비 조절)·찾기·발표 모드, 한글이 깨지지 않는 마크다운 보기(검색 전체 강조·내부 .md 링크 열기), 고해상도·어두운 화면 명도 대비 개선, .NET 별도 설치 없는 설치 파일과 무설치 포터블 ZIP. A free, ad-free PDF and Markdown viewer with non-destructive highlights and notes for Windows 10/11 64-bit.
-- [또또하늘 / AirQuality v1.4](https://play.google.com/store/apps/details?id=com.ddoddo.haneul): WHO 기준으로 미세먼지·초미세먼지를 보여 주는 Android 앱. 2,500원. 태블릿·폴더블 2분할 화면 지원. A paid (2,500 KRW) Android app that shows PM10/PM2.5 against WHO guidelines with tablet/foldable two-pane support.
-- [또또토글 / DevModeToggle v1.1](https://play.google.com/store/apps/details?id=com.devmodetoggle.app): 빠른 설정 타일 한 번으로 개발자 옵션을 켜고 끄는 Android 앱. 2,500원. 카드 화면과 어두운 화면, PC 연결 없이도 타일로 개발자 옵션 설정 화면 바로 열기. A paid (2,500 KRW) Android app that toggles Developer Options from a Quick Settings tile.
+- [또또캡처 / DdoddoCapture v1.0.0](https://github.com/dukdo2/DdoddoCapture): PrtSc 키 하나로 캡처·편집·화면 고정까지 끝내는 Windows 10/11 64비트 화면 캡처 프로그램. 무료(MIT). 편집 도구 7종(화살표·사각형·형광펜·고속 모자이크·번호 배지·글자 라벨·자르기), 100단계 되돌리기, 화면에 항상 위 고정(핀), 최근 1-100장 보관함, .NET 내장 설치 파일과 무설치 포터블 ZIP. A free, lightweight Windows screenshot & annotation tool with 7 edit tools, always-on-top pin, and capture history.
+- [또또하늘 / AirQuality v1.5](https://play.google.com/store/apps/details?id=com.ddoddo.haneul): WHO 기준으로 미세먼지·초미세먼지를 보여 주는 Android 앱. 2,500원. 홈 화면 위젯(2×1·4×1)과 태블릿·폴더블 2분할 화면 지원. A paid (2,500 KRW) Android app showing PM10/PM2.5 against WHO guidelines with home screen widgets and tablet/foldable two-pane support.
+- [또또토글 / DevModeToggle v1.2](https://play.google.com/store/apps/details?id=com.devmodetoggle.app): 빠른 설정 타일 한 번으로 개발자 옵션을 켜고 끄는 Android 앱. 2,500원. 상태 연동 배너, 태블릿·폴더블 2분할 화면, 어두운 화면, PC 연결 없이도 타일로 개발자 옵션 설정 화면 바로 열기. A paid (2,500 KRW) Android app that toggles Developer Options from a Quick Settings tile with two-pane tablet UX.
 
 ## 자세한 설명 (Details)
 
@@ -24,6 +25,7 @@
 - [또또집 다운로드 (GitHub Releases)](https://github.com/dukdo2/DdoddoZip/releases/latest)
 - [또또변환기 다운로드 (GitHub Releases)](https://github.com/dukdo2/DdoddoConvert/releases/latest)
 - [또또PDF리더 다운로드 (GitHub Releases)](https://github.com/ddoddocompany/DdoddoPDF/releases/latest)
+- [또또캡처 다운로드 (GitHub Releases)](https://github.com/dukdo2/DdoddoCapture/releases/latest)
 - [개인정보처리방침](https://ddoddocompany.github.io/ddoddo-policies/)
 - [카카오톡 채널 문의](http://pf.kakao.com/_rVrxmX)
 - [X (@DDODDOCompany)](https://x.com/DDODDOCompany)

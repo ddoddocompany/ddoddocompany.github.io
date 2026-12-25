@@ -4,8 +4,8 @@
 
 - 공식 홈페이지 / Official site: https://ddoddocompany.github.io/
 - GitHub: https://github.com/ddoddocompany
-- 이름 표기: 또또집(DdoddoZip), 또또변환기(DdoddoConvert), 또또PDF리더(DdoddoPDF), 또또하늘(AirQuality), 또또토글(DevModeToggle)
-- 공식 서비스 5종: Windows 무료 3종(또또집, 또또변환기, 또또PDF리더)과 Android 2,500원 2종(또또하늘, 또또토글)
+- 이름 표기: 또또집(DdoddoZip), 또또변환기(DdoddoConvert), 또또PDF리더(DdoddoPDF), 또또캡처(DdoddoCapture), 또또하늘(AirQuality), 또또토글(DevModeToggle)
+- 공식 서비스 6종: Windows 무료 4종(또또집, 또또변환기, 또또PDF리더, 또또캡처)과 Android 2,500원 2종(또또하늘, 또또토글)
 
 ## 한눈에 비교 (Summary table)
 
@@ -14,8 +14,9 @@
 | 또또집 | DdoddoZip | Windows 10/11 64비트 | v1.6.0 | 무료 (MIT 오픈소스) | 없음 | https://github.com/dukdo2/DdoddoZip |
 | 또또변환기 | DdoddoConvert | Windows 10/11 64비트 | v1.5.0 | 무료 (MIT 오픈소스) | 없음 | https://github.com/dukdo2/DdoddoConvert |
 | 또또PDF리더 | DdoddoPDF | Windows 10/11 64비트 | v0.2.1 | 무료 (MIT 오픈소스) | 없음 | https://github.com/ddoddocompany/DdoddoPDF |
-| 또또하늘 | AirQuality | Android (Google Play) | 1.4 | 2,500원 (1회 구매) | 없음 | https://play.google.com/store/apps/details?id=com.ddoddo.haneul |
-| 또또토글 | DevModeToggle | Android (Google Play) | 1.1 | 2,500원 (1회 구매) | 없음 | https://play.google.com/store/apps/details?id=com.devmodetoggle.app |
+| 또또캡처 | DdoddoCapture | Windows 10/11 64비트 | v1.0.0 | 무료 (MIT 오픈소스) | 없음 | https://github.com/dukdo2/DdoddoCapture |
+| 또또하늘 | AirQuality | Android (Google Play) | 1.5 | 2,500원 (1회 구매) | 없음 | https://play.google.com/store/apps/details?id=com.ddoddo.haneul |
+| 또또토글 | DevModeToggle | Android (Google Play) | 1.2 | 2,500원 (1회 구매) | 없음 | https://play.google.com/store/apps/details?id=com.devmodetoggle.app |
 
 ## 또또집 (DdoddoZip) v1.6.0
 
@@ -76,7 +77,21 @@
 - 이런 사람에게: PDF와 마크다운 문서를 광고 없이 가볍게 보고 싶은 Windows 사용자.
 - 주의: 코드 서명 인증서가 없어 처음 실행할 때 SmartScreen 안내가 나올 수 있습니다. PDF는 읽기만 하고 편집·저장하지 않습니다.
 
-## 또또하늘 (AirQuality) 1.4
+## 또또캡처 (DdoddoCapture) v1.0.0
+
+- 한 줄 소개: PrtSc 키 하나로 화면을 캡처하고 바로 복사·편집·화면 고정까지 끝내는 Windows 화면 캡처 프로그램. A free, lightweight Windows screenshot & annotation tool (MIT open source).
+- 지원 OS: Windows 10/11 64비트
+- 가격: 무료 (MIT 오픈소스)
+- 다운로드: https://github.com/dukdo2/DdoddoCapture/releases/latest
+- 핵심 기능:
+  - `PrtSc` 키로 자유 영역(사각형·자유형), 창 선택, 전체 화면, 현재 모니터를 빠르게 캡처하고 클립보드 복사
+  - 편집 도구 7종(화살표·사각형·형광펜·고속 모자이크·번호 배지 1,2,3·글자 라벨·자르기), 선 굵기 3단계·8색 팔레트·100단계 되돌리기(원본 유지)
+  - 화면에 고정(핀): 캡처 이미지를 항상 위 창으로 띄워 이동·휠 크기·투명도 조절
+  - 최근 1-100장 캡처 보관함: 다중 선택 일괄 복사/붙여넣기, 드래그 앤 드롭 내보내기
+  - .NET 내장 설치 파일과 무설치 포터블 ZIP 동시 제공, 광고와 로그인 없음
+- 주의: 코드 서명 인증서가 없어 처음 실행할 때 SmartScreen 안내가 나올 수 있습니다.
+
+## 또또하늘 (AirQuality) 1.5
 
 - 한 줄 소개: 미세먼지와 초미세먼지를 WHO 기준으로 보여 주는 Android 앱. An Android app showing PM10 and PM2.5 against WHO guidelines.
 - 지원 OS: Android (Google Play)
@@ -84,13 +99,14 @@
 - 설치: https://play.google.com/store/apps/details?id=com.ddoddo.haneul
 - 핵심 기능:
   - WHO 기준 4단계(좋음·보통·나쁨·매우 나쁨)로 실시간 미세먼지·초미세먼지 표시
+  - 홈 화면 위젯(2×1·4×1 크기 조절, 등급별 배경색, 새로고침) 지원 (v1.5 추가)
   - 시간대별 변화 그래프와 7일 예보
   - 기준을 넘는 날에만 울리는 요일·시간별 알림
   - 집·회사 등 즐겨찾기 지역 저장, 다크 모드, 태블릿·폴더블 2분할 화면 지원
   - 에어코리아·기상청 공공데이터 사용, 광고와 회원가입 없음
 - 참고: WHO 기준은 국내 기준보다 엄격하므로 다른 앱과 등급이 다르게 표시될 수 있습니다.
 
-## 또또토글 (DevModeToggle) 1.1
+## 또또토글 (DevModeToggle) 1.2
 
 - 한 줄 소개: 빠른 설정 타일 한 번으로 개발자 옵션을 켜고 끄는 Android 앱. An Android app that toggles Developer Options with one tap on a Quick Settings tile.
 - 지원 OS: Android (Google Play)
@@ -100,8 +116,8 @@
   - 상단 빠른 설정 타일을 한 번 눌러 개발자 옵션 켜기/끄기 (길게 누르면 설정 화면)
   - 끌 때 USB·무선 디버깅 상태를 기억해 함께 끄고, 켤 때 원래 상태로 복원 (은행·증권 앱이 개발자 옵션 때문에 막히는 경우 대비)
   - "화면만 끄기": 소리·재생은 유지하고 화면만 덮어 터치를 막음
-  - v1.1: 또또하늘과 같은 깔끔한 카드 화면, 화면 모드(시스템·밝게·어둡게), 빠른 설정 타일 아이콘 교체
-  - v1.1: PC 연결(권한 부여) 없이도 타일로 개발자 옵션 설정 화면을 바로 열 수 있음
+  - v1.2: 태블릿·폴더블 2분할(Two-Pane) UX 및 켜짐/꺼짐 상태 연동 배너 적용
+  - v1.1: 카드 화면, 화면 모드(시스템·밝게·어둡게), PC 연결 없이도 타일로 개발자 옵션 설정 화면 바로 열기
   - 광고와 회원가입 없음
 - 주의: 타일 한 번으로 개발자 옵션을 자동으로 켜고 끄려면 처음 한 번 PC(ADB)에서 권한을 부여하는 절차가 필요합니다. 접근성 서비스는 "화면만 끄기" 기능에만 쓰이며 동의 창을 거칩니다.
 
