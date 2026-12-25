@@ -304,8 +304,18 @@
     .features li { position: relative; padding-left: 22px; }
     .features li::before { content: ""; position: absolute; left: 2px; top: 0.6em; width: 8px; height: 8px; border-radius: 2px; background: var(--mint); }
     .features b { color: var(--text-main); }
-    .specs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 22px; }
+    .specs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; }
     .specs span { font-size: 0.78rem; font-weight: 600; color: var(--text-muted); background: #f1f5f9; padding: 3px 9px; border-radius: 6px; }
+    .more-features { margin: -8px 0 18px; }
+    .more-features summary {
+      cursor: pointer; list-style: none; display: inline-flex; align-items: center; gap: 6px;
+      font-size: 0.85rem; font-weight: 700; color: var(--teal-dark); padding: 4px 0;
+    }
+    .more-features summary::-webkit-details-marker { display: none; }
+    .more-features summary::before { content: "+"; font-weight: 800; color: var(--teal); }
+    .more-features[open] summary::before { content: "−"; }
+    .more-features .features { margin-top: 10px; margin-bottom: 0; }
+    .trust-note { text-align: center; font-size: 0.79rem; font-weight: 600; color: var(--text-muted); margin-bottom: -2px; }
     .card-actions { margin-top: auto; display: flex; flex-direction: column; gap: 10px; }
     .card-actions .btn { width: 100%; }
     .sub-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 4px 16px; font-size: 0.85rem; color: var(--text-muted); }
@@ -495,22 +505,28 @@
               </div>
               <p class="tagline">광고 없는 가벼운 Windows 압축 프로그램이에요.</p>
               <ul class="features">
-                <li><b>한글 파일명 자동 처리</b> — 다른 곳에서 열어도 이름이 깨질 걱정을 줄여요.</li>
+                <li><b>한글 파일명 자동 처리</b> — macOS·구 Windows ZIP도 이름이 깨질 걱정 없이 풀어요.</li>
                 <li><b>탐색기 우클릭 메뉴</b> — 파일이나 폴더를 우클릭하면 6가지 메뉴로 바로 압축하고 풀어요.</li>
-                <li><b>검색과 미리보기</b> — 압축을 풀기 전에 안에서 검색하고 내용을 미리 봐요.</li>
-                <li><b>암호 압축</b> — 중요한 파일은 AES-256 암호를 걸어 압축해요.</li>
-                <li><b>무결성 검사</b> — 파일이 손상되지 않았는지 확인해요.</li>
-                <li><b>분할 압축 생성·안내</b> — 10MB·25MB(이메일)·100MB·700MB·4GB 프리셋이나 원하는 크기(MB)로 .001·.002 분할 압축을 만들고 풀 수 있어요. 빠진 조각이 있으면 몇 번이 없는지 알려 줘요.</li>
-                <li><b>암호 바로 재입력</b> — 암호를 잘못 넣어도 같은 창에서 바로 다시 입력할 수 있어요.</li>
-                <li><b>남은 시간 표시</b> — 용량이 큰 압축·풀기 작업은 남은 예상 시간을 보여 줘요.</li>
-                <li><b>폴더 트리 바로 풀기·해시 확인</b> — 왼쪽 폴더 목록에서 원하는 폴더만 끌어 풀고, 압축을 풀지 않고도 SHA-256·MD5 해시를 확인·비교해요.</li>
-                <li><b>5개 언어 화면</b> — 한국어·English·简体中文·Español·日本語 중에서 골라 쓸 수 있어요.</li>
+                <li><b>분할 압축 생성·안내</b> — 10MB·25MB·100MB·700MB·4GB나 원하는 크기(MB)로 .001·.002 분할 압축을 만들고 풀어요.</li>
+                <li><b>5개 언어·암호 압축</b> — AES-256 암호 압축과 한국어·English·简体中文·Español·日本語 화면을 지원해요.</li>
               </ul>
+              <details class="more-features">
+                <summary>나머지 기능 더 보기 (6개)</summary>
+                <ul class="features">
+                  <li><b>검색과 미리보기</b> — 압축을 풀기 전에 안에서 검색하고 내용을 미리 봐요.</li>
+                  <li><b>무결성 검사</b> — 파일이 손상되지 않았는지 확인해요.</li>
+                  <li><b>분할 누락 조각 안내</b> — .z01·.001처럼 나뉜 파일에서 빠진 조각 번호를 알려 줘요.</li>
+                  <li><b>암호 바로 재입력</b> — 암호를 잘못 넣어도 같은 창에서 바로 다시 입력할 수 있어요.</li>
+                  <li><b>남은 시간 표시</b> — 용량이 큰 압축·풀기 작업은 남은 예상 시간을 보여 줘요.</li>
+                  <li><b>폴더 트리 바로 풀기·해시 확인</b> — 원하는 폴더만 끌어 풀고, SHA-256·MD5 해시를 바로 확인·비교해요.</li>
+                </ul>
+              </details>
               <div class="specs" aria-label="지원 형식">
                 <span>압축: ZIP · 7Z · TAR</span>
                 <span>풀기: RAR · ISO · CAB 외</span>
               </div>
               <div class="card-actions">
+                <p class="trust-note">광고 없음 · 무료 · Windows 10/11 64비트</p>
                 <a class="btn btn-primary" data-dl href="https://github.com/dukdo2/DdoddoZip/releases/latest">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
                   <span data-dl-label>설치 파일 받기</span>
@@ -536,20 +552,26 @@
               </div>
               <p class="tagline">이미지·음원·영상·문서 파일을 끌어다 놓으면 원하는 형식으로 바꿔 줘요. 사진 배경은 서버로 보내지 않고 내 PC 안에서 지워요.</p>
               <ul class="features">
-                <li><b>사진 배경 지우기</b> — PNG·WEBP로 바꿀 때 사진 배경을 투명하게 지워요. 서버로 보내지 않고 내 PC 안에서 처리하고, 처음 한 번만 약 4.6MB 파일을 내려받으면 그 뒤에는 인터넷 없이도 돼요.</li>
-                <li><b>HWP 변환</b> — 한글 프로그램이 없어도 HWP·HWPX 파일을 Word, PDF, 텍스트로 바꿔요. 글꼴·색상·표 배경색은 물론 표 셀 테두리와 안쪽 여백, 머리말·꼬리말 글자까지 최대한 그대로 옮겨요.</li>
-                <li><b>그림 크기 일괄 조절·용량 요약</b> — 긴 쪽 기준 1920px·1280px·800px로 비율을 유지해 한꺼번에 줄이고(작은 그림은 확대 안 함), 변환이 끝나면 줄어든 전체 용량과 비율을 한눈에 보여 줘요.</li>
-                <li><b>변환 프리셋</b> — 자주 쓰는 변환 설정을 저장해 두고 한 번 눌러 불러올 수 있어요. 사진 용량 줄이기, 투명 배경 PNG, 작은 영상 720p 같은 추천 프리셋도 들어 있어요.</li>
-                <li><b>저장 폴더 자동 열기</b> — 변환이 끝나면 결과 폴더를 바로 열어 주는 옵션을 켤 수 있어요.</li>
-                <li><b>사진 화질 고르기</b> — 고품질·균형·용량 절약 중 골라 사진 용량을 줄일 수 있어요. 같은 형식으로 용량만 줄이는 변환도 돼요.</li>
-                <li><b>한국어·English 화면</b> — 창 아래쪽 [언어] 메뉴에서 시스템·한국어·English를 다시 켜지 않고 바로 바꿀 수 있어요.</li>
-                <li><b>어두운 화면</b> — 창 아래쪽 [화면] 메뉴에서 시스템·밝게·어둡게를 골라 쓸 수 있어요.</li>
-                <li><b>사진 정보 지우기·영상 GIF</b> — 공유하기 전에 촬영 위치와 카메라 정보를 지우고, 영상은 GIF로 바꾸거나 용량을 줄여요.</li>
+                <li><b>사진 배경 지우기 (오프라인)</b> — 서버 전송 없이 내 PC에서 투명 배경 PNG·WEBP로 바꿔요(최초 1회 약 4.6MB 다운로드).</li>
+                <li><b>한글 없이 HWP 변환</b> — HWP·HWPX를 Word·PDF·텍스트로 바꾸고 표·서식·머리말을 최대한 유지해요.</li>
+                <li><b>그림 크기 일괄 조절·용량 요약</b> — 1920·1280·800px로 비율 유지 축소하고 줄어든 전체 용량과 비율을 바로 보여 줘요.</li>
+                <li><b>사진 위치(EXIF) 삭제·프리셋</b> — 공유 전 촬영 위치·카메라 정보를 지우고, 자주 쓰는 변환 설정을 1클릭으로 불러와요.</li>
               </ul>
+              <details class="more-features">
+                <summary>나머지 기능 더 보기 (5개)</summary>
+                <ul class="features">
+                  <li><b>추천 프리셋 내장</b> — 사진 용량 줄이기, 투명 배경 PNG, 작은 영상 720p 추천 프리셋이 들어 있어요.</li>
+                  <li><b>저장 폴더 자동 열기</b> — 변환이 끝나면 결과 폴더를 바로 열어 주는 옵션을 켤 수 있어요.</li>
+                  <li><b>사진 화질 3단계</b> — 고품질·균형·용량 절약 중 골라 같은 형식으로 용량만 줄일 수도 있어요.</li>
+                  <li><b>한국어·English 화면</b> — 창 아래쪽 [언어] 메뉴에서 재시작 없이 바로 바꿀 수 있어요.</li>
+                  <li><b>어두운 화면·영상 GIF</b> — 다크 모드를 지원하고, 영상을 GIF로 바꾸거나 720p·480p로 줄여요.</li>
+                </ul>
+              </details>
               <div class="specs" aria-label="지원 종류">
                 <span>이미지</span><span>배경 지우기</span><span>음원</span><span>영상</span><span>Office 문서</span><span>HWP</span><span>PDF</span><span>GIF</span>
               </div>
               <div class="card-actions">
+                <p class="trust-note">광고 없음 · 무료 · 내 PC 오프라인 처리</p>
                 <a class="btn btn-primary" data-dl href="https://github.com/dukdo2/DdoddoConvert/releases/latest">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
                   <span data-dl-label>설치 파일 받기</span>
@@ -584,6 +606,7 @@
                 <span>PDF</span><span>형광펜·메모</span><span>마크다운(.md)</span><span>멀티 탭</span><span>포터블 ZIP</span>
               </div>
               <div class="card-actions">
+                <p class="trust-note">광고·로그인 없음 · 무료 · .NET 별도 설치 불필요</p>
                 <a class="btn btn-primary" data-dl href="https://github.com/ddoddocompany/DdoddoPDF/releases/latest">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
                   <span data-dl-label>설치 파일 받기</span>
