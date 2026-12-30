@@ -339,7 +339,7 @@
     .nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 64px; }
     .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.15rem; letter-spacing: -0.02em; white-space: nowrap; }
     .brand small { font-weight: 600; font-size: 0.78rem; color: var(--text-muted); letter-spacing: 0.02em; }
-    .logo { display: block; flex: none; width: 47px; height: 9px; }
+    .logo { display: block; flex: none; width: 52px; height: 10px; }
     .nav-links { display: flex; align-items: center; gap: 4px; font-size: 0.92rem; font-weight: 600; color: var(--text-body); }
     .nav-links a { padding: 8px 12px; border-radius: 8px; transition: background 0.15s, color 0.15s; }
     .nav-links a:hover { background: var(--bg-soft); color: var(--teal-dark); }
@@ -433,6 +433,8 @@
       * { transition: none !important; animation: none !important; }
     }
   </style>
+  <link rel="stylesheet" href="css/desktop.css?v=20261230" media="(min-width: 769px)" />
+  <link rel="stylesheet" href="css/mobile.css?v=20261230" media="(max-width: 768px)" />
 </head>
 <body>
   <a class="skip" href="#faq">본문으로 건너뛰기</a>
@@ -645,6 +647,25 @@
       <p class="copy">© 2026 DDODDO Company. All rights reserved.</p>
     </div>
   </footer>
+
+  <nav class="mobile-tabbar" aria-label="모바일 빠른 이동">
+    <a href="index.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5.5v-6.5h-5V21H4a1 1 0 0 1-1-1z"/></svg>
+      <span>홈</span>
+    </a>
+    <a href="index.html#apps">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+      <span>모바일 앱</span>
+    </a>
+    <a href="index.html#pc">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+      <span>PC 도구</span>
+    </a>
+    <a href="faq.html" aria-current="page" class="is-active">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.7 2.2c-.8.4-1.2 1-1.2 1.8m0 3.2h.01"/></svg>
+      <span>질문</span>
+    </a>
+  </nav>
 
   <script>
     // 제품별 탭: 선택한 제품의 질문만 보여 준다. JS가 꺼져 있으면 전체가 그대로 보인다.

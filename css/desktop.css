@@ -1,0 +1,18 @@
+/* 또또컴퍼니 홈페이지 — PC 웹 전용 스타일 (769px 이상) */
+
+.mobile-only,
+.mobile-tabbar,
+.btn-share-pc {
+  display: none !important;
+}
+
+.desktop-only {
+  display: inline;
+}
+
+/* 중간 폭 PC (769px-960px) 상단 메뉴 눌림 방지 */
+@media (max-width: 960px) {
+  .brand small { display: none; }
+  .nav-links { gap: 2px; font-size: 0.86rem; }
+  .nav-links a { padding: 7px 9px; }
+}
