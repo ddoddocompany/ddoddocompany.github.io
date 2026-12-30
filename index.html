@@ -398,6 +398,44 @@
     .faq-tabs button[aria-selected="true"] { background: var(--teal); border-color: var(--teal); color: #fff; }
     .faq-more { margin-top: 24px; }
 
+    /* ---------- 제휴 · 제안 문의 카드 ---------- */
+    .contact-sec { padding-top: 12px; }
+    .contact-card {
+      display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 36px; align-items: start;
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: 20px;
+      box-shadow: var(--shadow); padding: 36px;
+    }
+    .contact-intro .eyebrow { margin-bottom: 12px; }
+    .contact-intro h2 { font-size: 1.55rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.32; }
+    .contact-intro p { margin-top: 10px; color: var(--text-body); font-size: 0.95rem; }
+    .contact-points { list-style: none; display: grid; gap: 8px; margin-top: 20px; font-size: 0.9rem; color: var(--text-body); }
+    .contact-points li::before { content: "✓"; color: var(--teal); font-weight: 800; margin-right: 8px; }
+    .contact-form { display: grid; gap: 14px; }
+    .contact-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .contact-chips button {
+      font: inherit; font-size: 0.86rem; font-weight: 700; cursor: pointer;
+      padding: 7px 14px; border-radius: 999px; border: 1px solid var(--border);
+      background: var(--bg-page); color: var(--text-body); transition: background 0.15s, border-color 0.15s, color 0.15s;
+    }
+    .contact-chips button[aria-pressed="true"] { background: var(--teal); border-color: var(--teal); color: #fff; }
+    .contact-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .field { display: grid; gap: 6px; }
+    .field label { font-size: 0.85rem; font-weight: 700; color: var(--text-main); }
+    .field label span { font-weight: 500; color: var(--text-muted); margin-left: 4px; font-size: 0.78rem; }
+    .field input, .field textarea {
+      width: 100%; font: inherit; font-size: 0.94rem; color: var(--text-main);
+      background: var(--bg-page); border: 1px solid var(--border); border-radius: 11px;
+      padding: 11px 13px; transition: border-color 0.15s, background 0.15s;
+    }
+    .field input:focus, .field textarea:focus { outline: none; border-color: var(--teal); background: #fff; }
+    .field textarea { min-height: 112px; resize: vertical; line-height: 1.55; }
+    .contact-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+    .contact-foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    .contact-privacy { font-size: 0.79rem; color: var(--text-muted); }
+    .contact-status { font-size: 0.88rem; font-weight: 700; padding: 10px 14px; border-radius: 10px; display: none; }
+    .contact-status.ok { display: block; background: var(--bg-soft); color: var(--teal-dark); border: 1px solid var(--mint-border); }
+    .contact-status.err { display: block; background: #fef2f2; color: #b91c1c; border: 1px solid #fecaca; }
+
     /* ---------- 후원 ---------- */
     .sponsor {
       display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px;
@@ -471,6 +509,7 @@
         <a href="#apps">모바일 앱</a>
         <a href="#install">설치 안내</a>
         <a href="#faq">자주 묻는 질문</a>
+        <a href="#contact">제휴·제안</a>
         <a href="https://github.com/ddoddocompany" target="_blank" rel="noopener">GitHub</a>
         <a class="nav-cta" href="https://github.com/sponsors/dukdo2" target="_blank" rel="noopener">♥ 후원하기</a>
       </nav>
@@ -820,6 +859,59 @@
       </div>
     </section>
 
+    <!-- 제휴 · 제안 문의 -->
+    <section id="contact" class="contact-sec">
+      <div class="wrap">
+        <div class="contact-card">
+          <div class="contact-intro">
+            <span class="eyebrow">제휴 · 협업 · 기능 제안</span>
+            <h2>또또컴퍼니에 <br />편하게 제안해 주세요</h2>
+            <p>기업·단체 도입, 콘텐츠 협업, 새 기능 아이디어까지 연락처와 간단한 내용만 남겨 주시면 담당자 메일로 바로 전달돼요.</p>
+            <ul class="contact-points">
+              <li>이메일 또는 전화번호 중 편한 연락처로 회신해 드려요</li>
+              <li>접수된 내용은 문의 답변 외 다른 용도로 쓰지 않아요</li>
+              <li>빠른 채팅 문의는 아래 카카오톡 채널도 열려 있어요</li>
+            </ul>
+          </div>
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="contact-chips" role="group" aria-label="문의 유형">
+              <button type="button" data-cat-btn aria-pressed="true" data-value="제휴·협업">제휴·협업</button>
+              <button type="button" data-cat-btn aria-pressed="false" data-value="기능 제안">기능 제안</button>
+              <button type="button" data-cat-btn aria-pressed="false" data-value="기업·단체 도입">기업·단체 도입</button>
+              <button type="button" data-cat-btn aria-pressed="false" data-value="기타 문의">기타 문의</button>
+            </div>
+            <div class="contact-hp" aria-hidden="true">
+              <label for="c-website">Website</label>
+              <input id="c-website" name="website" type="text" tabindex="-1" autocomplete="off" />
+            </div>
+            <div class="field">
+              <label for="c-name">이름 또는 회사명 <span>(선택)</span></label>
+              <input id="c-name" name="name" type="text" maxlength="80" placeholder="예: 홍길동 / 또또랩" autocomplete="organization" />
+            </div>
+            <div class="contact-row">
+              <div class="field">
+                <label for="c-email">이메일 <span>(필수 또는 전화번호)</span></label>
+                <input id="c-email" name="email" type="email" maxlength="120" placeholder="name@example.com" autocomplete="email" />
+              </div>
+              <div class="field">
+                <label for="c-phone">전화번호 <span>(선택)</span></label>
+                <input id="c-phone" name="phone" type="tel" maxlength="30" placeholder="010-0000-0000" autocomplete="tel" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="c-msg">제안 내용 <span>(필수)</span></label>
+              <textarea id="c-msg" name="message" maxlength="2000" placeholder="제휴·협업 또는 제안하고 싶은 내용을 간단히 적어 주세요." required></textarea>
+            </div>
+            <div id="contact-status" class="contact-status" role="status" aria-live="polite"></div>
+            <div class="contact-foot">
+              <span class="contact-privacy">보내기를 누르면 문의 회신을 위한 연락처 수집에 동의해요.</span>
+              <button type="submit" id="contact-submit" class="btn btn-primary">제안 보내기</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
     <!-- 후원 -->
     <section class="sponsor-sec">
       <div class="wrap">
@@ -842,6 +934,7 @@
         <span>경기도 안양시 동안구 관평로 333, 2동 307호</span>
       </div>
       <nav class="links" aria-label="바로 가기">
+        <a href="#contact">제휴·제안 문의</a>
         <a href="#faq">자주 묻는 질문</a>
         <a href="https://github.com/ddoddocompany" target="_blank" rel="noopener">GitHub</a>
         <a href="https://play.google.com/store/search?q=pub%3ADDODDO+Company&c=apps" target="_blank" rel="noopener">Google Play</a>
@@ -977,6 +1070,86 @@
       }
       navLinks.forEach(function (a) {
         a.addEventListener('click', function () { setActive(a.dataset.mnav); });
+      });
+    })();
+  </script>
+  <script>
+    // 제휴·제안 폼: Google Apps Script 웹 앱 URL(CONTACT_ENDPOINT)로 전송해 본인 Gmail로 자동 수신한다.
+    (function () {
+      var CONTACT_ENDPOINT = 'https://script.google.com/macros/s/AKfycbytVXhvJmME2AHRhsoKoksAQhQvpaGQo1khYVLEKfgjEBj4_gcDYrtxZHCkN0ovoOQs/exec';
+      var form = document.getElementById('contact-form');
+      if (!form) return;
+      var category = '제휴·협업';
+      var chips = Array.prototype.slice.call(form.querySelectorAll('[data-cat-btn]'));
+      var statusEl = document.getElementById('contact-status');
+      var submitBtn = document.getElementById('contact-submit');
+
+      chips.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          category = btn.dataset.value || '제휴·협업';
+          chips.forEach(function (b) { b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+        });
+      });
+
+      function setStatus(type, msg) {
+        statusEl.className = 'contact-status ' + type;
+        statusEl.textContent = msg;
+      }
+
+      form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        var name = (form.name.value || '').trim();
+        var email = (form.email.value || '').trim();
+        var phone = (form.phone.value || '').trim();
+        var message = (form.message.value || '').trim();
+        var website = (form.website.value || '').trim();
+
+        if (!email && !phone) {
+          setStatus('err', '회신받을 이메일 또는 전화번호 중 하나는 입력해 주세요.');
+          form.email.focus();
+          return;
+        }
+        if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          setStatus('err', '이메일 주소를 올바른 형식으로 입력해 주세요.');
+          form.email.focus();
+          return;
+        }
+        if (message.length < 3) {
+          setStatus('err', '제안 내용을 조금 더 자세히 적어 주세요.');
+          form.message.focus();
+          return;
+        }
+
+        var payload = { category: category, name: name, email: email, phone: phone, message: message, website: website };
+        if (!CONTACT_ENDPOINT) {
+          var summary = '[' + category + ']\n이름/회사: ' + (name || '-') + '\n이메일: ' + (email || '-') + '\n전화번호: ' + (phone || '-') + '\n\n' + message;
+          try { await navigator.clipboard.writeText(summary); } catch (_) {}
+          setStatus('ok', '자동 전송 연결 전이라 입력한 내용을 클립보드에 복사했어요. 카카오톡 채널로 바로 붙여넣어 보내실 수 있어요.');
+          return;
+        }
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = '보내는 중…';
+        try {
+          // Google Apps Script 웹 앱은 text/plain CORS 단순 요청으로 보내면 프리플라이트 없이 안정적으로 수신된다.
+          var res = await fetch(CONTACT_ENDPOINT, {
+            method: 'POST',
+            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body: JSON.stringify(payload)
+          });
+          var data = null;
+          try { data = await res.json(); } catch (_) {}
+          if (!res.ok || (data && data.ok === false)) {
+            throw new Error((data && data.error) || '전송에 실패했어요.');
+          }
+          form.reset();
+          setStatus('ok', '제안이 정상 접수되어 담당자 메일로 전달됐어요. 확인 후 빠르게 회신해 드릴게요.');
+        } catch (err) {
+          setStatus('err', (err && err.message) || '전송 중 문제가 생겼어요. 잠시 후 다시 시도하거나 카카오톡 채널로 문의해 주세요.');
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = '제안 보내기';
+        }
       });
     })();
   </script>

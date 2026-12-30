@@ -71,7 +71,8 @@ main.home-main > #apps { order: 2; }
 main.home-main > #pc { order: 3; }
 main.home-main > #install { order: 4; }
 main.home-main > #faq { order: 5; }
-main.home-main > .sponsor-sec { order: 6; }
+main.home-main > #contact { order: 6; }
+main.home-main > .sponsor-sec { order: 7; }
 
 /* ---------- 모바일 히어로 ---------- */
 .hero {
@@ -395,6 +396,44 @@ section {
 }
 .page-head p {
   font-size: 0.92rem;
+}
+
+/* ---------- 제휴 · 제안 카드 모바일 ---------- */
+.contact-card {
+  grid-template-columns: 1fr;
+  gap: 20px;
+  padding: 22px 16px;
+  border-radius: 16px;
+}
+.contact-intro h2 {
+  font-size: 1.32rem;
+}
+.contact-intro h2 br {
+  display: none;
+}
+.contact-intro p {
+  font-size: 0.9rem;
+}
+.contact-points {
+  margin-top: 14px;
+  font-size: 0.86rem;
+}
+.contact-row {
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+.contact-chips button {
+  min-height: 38px;
+  padding: 7px 12px;
+  font-size: 0.83rem;
+}
+.contact-foot {
+  flex-direction: column;
+  align-items: stretch;
+}
+.contact-foot .btn {
+  width: 100%;
+  min-height: 48px;
 }
 
 /* ---------- 후원 배너 ---------- */
