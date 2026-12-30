@@ -13,8 +13,8 @@
 |---|---|---|---|---|---|---|
 | 또또집 | DdoddoZip | Windows 10/11 64비트 | v1.6.3 | 무료 (MIT 오픈소스) | 없음 | https://github.com/dukdo2/DdoddoZip |
 | 또또변환기 | DdoddoConvert | Windows 10/11 64비트 | v1.6.1 | 무료 (MIT 오픈소스) | 없음 | https://github.com/dukdo2/DdoddoConvert |
-| 또또PDF리더 | DdoddoPDF | Windows 10/11 64비트 | v0.3.0 | 무료 (MIT 오픈소스) | 없음 | https://github.com/ddoddocompany/DdoddoPDF |
-| 또또캡처 | DdoddoCapture | Windows 10/11 64비트 | v1.2.1 | 무료 (MIT 오픈소스) | 없음 | https://github.com/dukdo2/DdoddoCapture |
+| 또또PDF리더 | DdoddoPDF | Windows 10/11 64비트 | v1.0.0 | 무료 (MIT 오픈소스 · AI 요약 BYOK, Pro 준비 중) | 없음 | https://github.com/ddoddocompany/DdoddoPDF |
+| 또또캡처 | DdoddoCapture | Windows 10/11 64비트 | v1.3.0 | 무료 (MIT 오픈소스) | 없음 | https://github.com/dukdo2/DdoddoCapture |
 | 또또하늘 | AirQuality | Android (Google Play) | 1.5 | 2,500원 (1회 구매) | 없음 | https://play.google.com/store/apps/details?id=com.ddoddo.haneul |
 | 또또토글 | DevModeToggle | Android (Google Play) | 1.2 | 2,500원 (1회 구매) | 없음 | https://play.google.com/store/apps/details?id=com.devmodetoggle.app |
 
@@ -62,35 +62,39 @@
 - 이런 사람에게: HWP·PDF·사진을 웹 변환 사이트에 올리기 꺼려지는 사용자.
 - 주의: SmartScreen 안내가 나올 수 있습니다.
 
-## 또또PDF리더 (DdoddoPDF) v0.3.0
+## 또또PDF리더 (DdoddoPDF) v1.0.0
 
-- 한 줄 소개: 광고 없이 가볍고 빠른 Windows PDF·마크다운(.md) 문서 뷰어. A free, ad-free, lightweight PDF and Markdown viewer for Windows (MIT open source).
+- 한 줄 소개: 광고 없이 가볍고 빠른 Windows PDF·마크다운(.md)·Word 문서 뷰어. A free, ad-free Windows PDF, Markdown, and Word viewer with optional BYOK AI summary (MIT open source).
 - 지원 OS: Windows 10(버전 2004) 이상·Windows 11, 64비트
-- 가격: 무료 (MIT 오픈소스)
+- 가격: 무료 (MIT 오픈소스 · AI 요약 제외 전 기능 영구 무료 / 내 Gemini API 키 BYOK 지원 / Pro 구독 준비 중)
 - 다운로드: https://github.com/ddoddocompany/DdoddoPDF/releases/latest
 - 핵심 기능:
   - PDF 열기: 열기 버튼·끌어다 놓기, 여러 문서를 탭으로 열기, 연속 스크롤, 두 쪽 나란히 보기(표지 따로 보기 포함), 확대·축소·너비/쪽 맞춤, 90도 회전
   - 쪽 미리보기와 목차(긴 제목 자동 줄바꿈·드래그 너비 조절), 사용자 책갈피 저장·관리(Ctrl+B), 문서 정보 창(Ctrl+D), 현재 쪽 PNG 저장 및 드래그 영역 클립보드 캡처, 문서 안 찾기, 글자 선택·복사, 원본을 건드리지 않는 형광펜(Ctrl+H)·메모, 암호 PDF 열기, 인쇄, 전체 화면·발표 모드
-  - 마크다운(.md, .markdown) 보기: UTF-8 한글이 깨지지 않게 읽고, 검색어 전체 강조·내부 .md 링크 새 탭 열기·제목·목록·표·코드·링크·그림을 PDF와 같은 창에서 탭으로 열기 (보기 전용, 인쇄 미지원)
-  - 화면 모드: 시스템·밝게·어둡게 (고해상도 DPI 가독성 및 어두운 화면 명도 대비 강화)
+  - 손글씨 펜·문구 편집(`Ctrl+E`, `Ctrl+S`): 마우스·펜·터치 손글씨, 형광펜, 지우개, 문구 덮어쓰기 및 빈 공간 텍스트 추가 (덮은 원래 글자는 파일 내부에 남으므로 개인정보 삭제 용도 사용 금지)
+  - Word 문서 열기(`.docx`/`.doc`/`.rtf`, Word 또는 LibreOffice 필요) 및 `Microsoft Print to PDF` 인쇄 받기
+  - AI 문서 요약 사이드 패널(`Ctrl+Shift+A`): 핵심 요약·계약서/약관 주의 조항 점검·문서 Q&A, `[p.N]` 쪽 인용 이동·강조·형광펜 영구 저장. 본인 Gemini API 키는 Windows DPAPI로 로컬 암호화 저장되며, `[요약 시작]`·`[점검 시작]`·`[질문 보내기]` 클릭 시에만 선택한 범위의 텍스트를 전송(파일 자체 미전송)
+  - 마크다운(.md, .markdown) 보기: UTF-8 한글이 깨지지 않게 읽고, 검색어 전체 강조·내부 .md 링크 새 탭 열기·제목·목록·표·코드·링크·그림을 PDF와 같은 창에서 탭으로 열기 (마크다운은 보기 전용, 인쇄 미지원)
+  - 화면 모드: 시스템·밝게·어둡게 (고해상도 DPI 가독성·어두운 화면 명도 대비·대기 메모리 절약)
   - .NET 별도 설치가 필요 없는 설치 파일(관리자 권한 없이 설치)과 무설치 포터블 ZIP 제공
   - 광고와 계정·로그인 없음
-- 이런 사람에게: PDF와 마크다운 문서를 광고 없이 가볍게 보고 싶은 Windows 사용자.
-- 주의: 코드 서명 인증서가 없어 처음 실행할 때 SmartScreen 안내가 나올 수 있습니다. PDF는 읽기만 하고 편집·저장하지 않습니다.
+- 이런 사람에게: PDF·Word·마크다운 문서를 광고 없이 가볍게 보고 필기·AI 요약까지 쓰고 싶은 Windows 사용자.
+- 주의: 코드 서명 인증서가 없어 처음 실행할 때 SmartScreen 안내가 나올 수 있습니다. 마크다운은 보기 전용이며, 문구 덮어쓰기는 개인정보 삭제 용도로 사용하지 마세요.
 
-## 또또캡처 (DdoddoCapture) v1.2.1
+## 또또캡처 (DdoddoCapture) v1.3.0
 
-- 한 줄 소개: PrtSc 키 하나로 화면을 캡처하고 바로 복사·편집·화면 고정까지 끝내는 Windows 화면 캡처 프로그램. A free, lightweight Windows screenshot & annotation tool (MIT open source).
+- 한 줄 소개: PrtSc 키 하나로 화면을 캡처하고 바로 복사·오프라인 글자 복사(OCR)·편집·화면 고정까지 끝내는 Windows 화면 캡처 프로그램. A free, lightweight Windows screenshot & offline OCR tool (MIT open source).
 - 지원 OS: Windows 10/11 64비트
 - 가격: 무료 (MIT 오픈소스)
 - 다운로드: https://github.com/dukdo2/DdoddoCapture/releases/latest
 - 핵심 기능:
   - `PrtSc` 키로 자유 영역(사각형·자유형), 작업 표시줄·위젯·고정 창까지 포함하는 창 선택, 전체 화면, 현재 모니터를 빠르게 캡처하고 클립보드 복사
+  - 오프라인 화면 글자 복사(OCR): 서버 업로드 없이 Windows 내장 기능(`Windows.Media.Ocr`)으로 편집 창·보관함에서 `[텍스트 복사]`(`Ctrl+Shift+C`) 및 편집 창 `텍스트 선택(8)` 드래그 부분 복사 지원 (Windows 한국어/영어 언어 팩 필요)
   - 편집 도구 7종(화살표·사각형·형광펜·고속 모자이크·번호 배지 1,2,3·글자 라벨·자르기), 선 굵기 1-24px 자유 조절(`[`, `]` 키)·8색 팔레트·100단계 되돌리기(원본 유지)
   - 화면에 고정(핀): 캡처 이미지를 항상 위 창으로 띄워 이동·휠 크기·투명도 조절
   - 최근 1-100장 캡처 보관함(`PrtSc` 화면 숫자 키 `5` 바로 열기, 단축키 변경 가능): 다중 선택 일괄 복사/붙여넣기, 드래그 앤 드롭 내보내기, 트레이 대기 시 메모리 자동 정리
   - .NET 내장 설치 파일과 무설치 포터블 ZIP 동시 제공, 광고와 로그인 없음
-- 주의: 코드 서명 인증서가 없어 처음 실행할 때 SmartScreen 안내가 나올 수 있습니다.
+- 주의: 코드 서명 인증서가 없어 처음 실행할 때 SmartScreen 안내가 나올 수 있습니다. 글자 인식은 작은 글씨·특수 문자 등에서 일부 오차가 있을 수 있습니다.
 
 ## 또또하늘 (AirQuality) 1.5
 
