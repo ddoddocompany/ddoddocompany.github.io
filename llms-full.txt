@@ -11,14 +11,14 @@
 
 | 서비스 | 영문명 | 플랫폼 | 최신 버전 | 가격 | 광고 | 공식 링크 |
 |---|---|---|---|---|---|---|
-| 또또집 | DdoddoZip | Windows 10/11 64비트 | v1.6.0 | 무료 (MIT 오픈소스) | 없음 | https://github.com/dukdo2/DdoddoZip |
-| 또또변환기 | DdoddoConvert | Windows 10/11 64비트 | v1.5.0 | 무료 (MIT 오픈소스) | 없음 | https://github.com/dukdo2/DdoddoConvert |
-| 또또PDF리더 | DdoddoPDF | Windows 10/11 64비트 | v0.2.1 | 무료 (MIT 오픈소스) | 없음 | https://github.com/ddoddocompany/DdoddoPDF |
-| 또또캡처 | DdoddoCapture | Windows 10/11 64비트 | v1.0.0 | 무료 (MIT 오픈소스) | 없음 | https://github.com/dukdo2/DdoddoCapture |
+| 또또집 | DdoddoZip | Windows 10/11 64비트 | v1.6.3 | 무료 (MIT 오픈소스) | 없음 | https://github.com/dukdo2/DdoddoZip |
+| 또또변환기 | DdoddoConvert | Windows 10/11 64비트 | v1.6.1 | 무료 (MIT 오픈소스) | 없음 | https://github.com/dukdo2/DdoddoConvert |
+| 또또PDF리더 | DdoddoPDF | Windows 10/11 64비트 | v0.3.0 | 무료 (MIT 오픈소스) | 없음 | https://github.com/ddoddocompany/DdoddoPDF |
+| 또또캡처 | DdoddoCapture | Windows 10/11 64비트 | v1.2.1 | 무료 (MIT 오픈소스) | 없음 | https://github.com/dukdo2/DdoddoCapture |
 | 또또하늘 | AirQuality | Android (Google Play) | 1.5 | 2,500원 (1회 구매) | 없음 | https://play.google.com/store/apps/details?id=com.ddoddo.haneul |
 | 또또토글 | DevModeToggle | Android (Google Play) | 1.2 | 2,500원 (1회 구매) | 없음 | https://play.google.com/store/apps/details?id=com.devmodetoggle.app |
 
-## 또또집 (DdoddoZip) v1.6.0
+## 또또집 (DdoddoZip) v1.6.3
 
 - 한 줄 소개: 광고 없는 가벼운 Windows 압축 프로그램. An ad-free, lightweight archive manager for Windows (free, MIT open source).
 - 지원 OS: Windows 10/11 64비트
@@ -30,7 +30,8 @@
   - 탐색기 우클릭 메뉴 6종(압축하기, 여기에 풀기 등), 메뉴 켜기/끄기
   - 압축을 풀기 전에 내부 검색과 미리보기
   - AES-256 암호 압축, 무결성 검사
-  - 분할 압축 생성(10MB·25MB·100MB·700MB·4GB 프리셋·직접 입력, .001·.002 생성 및 열기·해제) 및 빠진 조각 번호 안내
+  - 분할 압축 생성(10MB·25MB·100MB·700MB·4GB 프리셋·직접 입력, .001·.002 생성) 및 `.001`·`.z01`+`.zip`·`.part1.rar`·`.rar`+`.r00` 분할 세트 열기·해제·누락 조각 번호 안내(5개 언어)
+  - 확장자 아이콘 캐시 상한(128개) 및 미리보기/최소화 시 미사용 메모리 즉시 회수
   - 폴더 트리에서 바로 끌어 풀기, 압축을 풀지 않고 SHA-256·MD5 해시 확인·비교
   - 암호를 잘못 입력하면 같은 창에서 오류를 알려 주고 바로 다시 입력
   - 용량이 큰 압축·풀기 작업의 남은 예상 시간(ETA) 표시
@@ -39,7 +40,7 @@
 - 이런 사람에게: 반디집·알집의 광고나 유료 전환이 불편한 Windows 사용자.
 - 주의: 코드 서명 인증서가 없어 처음 실행할 때 SmartScreen 안내가 나올 수 있습니다("추가 정보" → "실행").
 
-## 또또변환기 (DdoddoConvert) v1.5.0
+## 또또변환기 (DdoddoConvert) v1.6.1
 
 - 한 줄 소개: 확장자만 바꾸지 않고 형식에 맞게 제대로 바꿔 주는 파일 변환 프로그램. A free, open-source file converter for Windows.
 - 지원 OS: Windows 10/11 64비트
@@ -57,19 +58,19 @@
   - 사진 화질 3단계: 고품질·균형·용량 절약 중 선택, 같은 형식으로 용량만 줄이는 변환도 가능
   - 한국어·English 화면: 창 아래쪽 [언어] 메뉴에서 시스템·한국어·English를 다시 켜지 않고 바로 전환
   - 탐색기 우클릭 "또또변환기로 변환"
-  - PDF 합치기·나누기, 드래그 앤 드롭 형식 감지, 어두운 화면(다크 모드), GitHub 릴리스 자동 업데이트
+  - PDF 합치기(순서 변경 드래그·Alt+방향키)·쪽 회전(90°/180°/270°)·구간 다중 분할(`1-3, 4-6, 7`)·CLI(`ddcv`), 드래그 앤 드롭 형식 감지, 어두운 화면(다크 모드), 배경 제거 ONNX 120초 유휴 자동 언로드, GitHub 릴리스 자동 업데이트
 - 이런 사람에게: HWP·PDF·사진을 웹 변환 사이트에 올리기 꺼려지는 사용자.
 - 주의: SmartScreen 안내가 나올 수 있습니다.
 
-## 또또PDF리더 (DdoddoPDF) v0.2.1
+## 또또PDF리더 (DdoddoPDF) v0.3.0
 
 - 한 줄 소개: 광고 없이 가볍고 빠른 Windows PDF·마크다운(.md) 문서 뷰어. A free, ad-free, lightweight PDF and Markdown viewer for Windows (MIT open source).
 - 지원 OS: Windows 10(버전 2004) 이상·Windows 11, 64비트
 - 가격: 무료 (MIT 오픈소스)
 - 다운로드: https://github.com/ddoddocompany/DdoddoPDF/releases/latest
 - 핵심 기능:
-  - PDF 열기: 열기 버튼·끌어다 놓기, 여러 문서를 탭으로 열기, 연속 스크롤, 확대·축소·너비/쪽 맞춤, 90도 회전
-  - 쪽 미리보기와 목차(긴 제목 자동 줄바꿈·드래그 너비 조절), 문서 안 찾기, 글자 선택·복사, 원본을 건드리지 않는 형광펜(Ctrl+H)·메모, 암호가 걸린 PDF 열기, 인쇄(전체·현재 쪽·쪽 범위), 전체 화면과 발표 모드
+  - PDF 열기: 열기 버튼·끌어다 놓기, 여러 문서를 탭으로 열기, 연속 스크롤, 두 쪽 나란히 보기(표지 따로 보기 포함), 확대·축소·너비/쪽 맞춤, 90도 회전
+  - 쪽 미리보기와 목차(긴 제목 자동 줄바꿈·드래그 너비 조절), 사용자 책갈피 저장·관리(Ctrl+B), 문서 정보 창(Ctrl+D), 현재 쪽 PNG 저장 및 드래그 영역 클립보드 캡처, 문서 안 찾기, 글자 선택·복사, 원본을 건드리지 않는 형광펜(Ctrl+H)·메모, 암호 PDF 열기, 인쇄, 전체 화면·발표 모드
   - 마크다운(.md, .markdown) 보기: UTF-8 한글이 깨지지 않게 읽고, 검색어 전체 강조·내부 .md 링크 새 탭 열기·제목·목록·표·코드·링크·그림을 PDF와 같은 창에서 탭으로 열기 (보기 전용, 인쇄 미지원)
   - 화면 모드: 시스템·밝게·어둡게 (고해상도 DPI 가독성 및 어두운 화면 명도 대비 강화)
   - .NET 별도 설치가 필요 없는 설치 파일(관리자 권한 없이 설치)과 무설치 포터블 ZIP 제공
@@ -77,17 +78,17 @@
 - 이런 사람에게: PDF와 마크다운 문서를 광고 없이 가볍게 보고 싶은 Windows 사용자.
 - 주의: 코드 서명 인증서가 없어 처음 실행할 때 SmartScreen 안내가 나올 수 있습니다. PDF는 읽기만 하고 편집·저장하지 않습니다.
 
-## 또또캡처 (DdoddoCapture) v1.0.0
+## 또또캡처 (DdoddoCapture) v1.2.1
 
 - 한 줄 소개: PrtSc 키 하나로 화면을 캡처하고 바로 복사·편집·화면 고정까지 끝내는 Windows 화면 캡처 프로그램. A free, lightweight Windows screenshot & annotation tool (MIT open source).
 - 지원 OS: Windows 10/11 64비트
 - 가격: 무료 (MIT 오픈소스)
 - 다운로드: https://github.com/dukdo2/DdoddoCapture/releases/latest
 - 핵심 기능:
-  - `PrtSc` 키로 자유 영역(사각형·자유형), 창 선택, 전체 화면, 현재 모니터를 빠르게 캡처하고 클립보드 복사
-  - 편집 도구 7종(화살표·사각형·형광펜·고속 모자이크·번호 배지 1,2,3·글자 라벨·자르기), 선 굵기 3단계·8색 팔레트·100단계 되돌리기(원본 유지)
+  - `PrtSc` 키로 자유 영역(사각형·자유형), 작업 표시줄·위젯·고정 창까지 포함하는 창 선택, 전체 화면, 현재 모니터를 빠르게 캡처하고 클립보드 복사
+  - 편집 도구 7종(화살표·사각형·형광펜·고속 모자이크·번호 배지 1,2,3·글자 라벨·자르기), 선 굵기 1-24px 자유 조절(`[`, `]` 키)·8색 팔레트·100단계 되돌리기(원본 유지)
   - 화면에 고정(핀): 캡처 이미지를 항상 위 창으로 띄워 이동·휠 크기·투명도 조절
-  - 최근 1-100장 캡처 보관함: 다중 선택 일괄 복사/붙여넣기, 드래그 앤 드롭 내보내기
+  - 최근 1-100장 캡처 보관함(`PrtSc` 화면 숫자 키 `5` 바로 열기, 단축키 변경 가능): 다중 선택 일괄 복사/붙여넣기, 드래그 앤 드롭 내보내기, 트레이 대기 시 메모리 자동 정리
   - .NET 내장 설치 파일과 무설치 포터블 ZIP 동시 제공, 광고와 로그인 없음
 - 주의: 코드 서명 인증서가 없어 처음 실행할 때 SmartScreen 안내가 나올 수 있습니다.
 
