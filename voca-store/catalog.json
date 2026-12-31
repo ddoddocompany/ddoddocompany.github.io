@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-31T20:05:00+09:00",
+  "disclaimer": "각 시험 대비 단어장은 학습 편의를 위해 자체 선별·제작한 자료이며, ETS(TOEIC·TOEFL) 및 각 시험 주관 기관과 제휴·승인 관계가 아닙니다.",
+  "decks": [
+    {
+      "id": "store-toeic-100",
+      "name": "토익 대비 빈출 100선",
+      "category": "공인시험",
+      "lang": "en-US",
+      "count": 100,
+      "priceType": "free",
+      "summary": "비즈니스·실무 독해에 자주 나오는 핵심 어휘와 자체 제작 예문",
+      "version": 1,
+      "bundledFallback": true,
+      "url": "https://ddoddocompany.github.io/voca-store/decks/store-toeic-100.json"
+    },
+    {
+      "id": "store-toefl-100",
+      "name": "토플 대비 빈출 100선",
+      "category": "공인시험",
+      "lang": "en-US",
+      "count": 100,
+      "priceType": "free",
+      "summary": "학술 지문·에세이 핵심 어휘와 자체 제작 예문",
+      "version": 1,
+      "bundledFallback": true,
+      "url": "https://ddoddocompany.github.io/voca-store/decks/store-toefl-100.json"
+    },
+    {
+      "id": "store-hsk-100",
+      "name": "HSK 대비 중국어 핵심 100선",
+      "category": "중국어",
+      "lang": "zh-CN",
+      "count": 100,
+      "priceType": "free",
+      "summary": "간체자·병음·한국어 뜻·예문까지 담은 중국어 입문-초급 핵심 어휘",
+      "version": 1,
+      "bundledFallback": true,
+      "url": "https://ddoddocompany.github.io/voca-store/decks/store-hsk-100.json"
+    }
+  ]
+}
