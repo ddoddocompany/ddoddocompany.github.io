@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T12:40:00+09:00",
+  "updatedAt": "2027-01-01T12:55:00+09:00",
   "disclaimer": "각 시험 대비 단어장은 학습 편의를 위해 자체 선별·제작한 자료이며, ETS(TOEIC·TOEFL) 및 각 시험 주관 기관과 제휴·승인 관계가 아닙니다.",
   "items": [
     {
@@ -58,10 +58,82 @@
       "lang": "zh-CN",
       "priceType": "free",
       "count": 1000,
-      "version": 1,
+      "version": 2,
       "keywords": "HSK 중국어 간체자 병음 성조 회화 독해 핵심 1000",
       "preview": ["您好", "学校", "工作", "复习", "人工智能"],
       "url": "https://ddoddocompany.github.io/voca-store/decks/store-hsk-1000.json"
+    },
+    {
+      "id": "store-dele-1000",
+      "name": "DELE 대비 스페인어 핵심 1,000선",
+      "desc": "DELE A1-B2 일상·여행·사회·핵심 동사 1,000단어와 성별 표기·예문",
+      "lang": "es-ES",
+      "priceType": "free",
+      "count": 1000,
+      "version": 1,
+      "keywords": "DELE 스페인어 Spanish A1 A2 B1 B2 핵심 1000",
+      "preview": ["saludar", "vivienda", "desayuno", "transporte", "sostenibilidad"],
+      "url": "https://ddoddocompany.github.io/voca-store/decks/store-dele-1000.json"
+    },
+    {
+      "id": "store-delf-1000",
+      "name": "DELF 대비 프랑스어 핵심 1,000선",
+      "desc": "DELF A1-B2 생활·학업·직장·문화 핵심 1,000단어와 성별 표기·예문",
+      "lang": "fr-FR",
+      "priceType": "free",
+      "count": 1000,
+      "version": 1,
+      "keywords": "DELF 프랑스어 불어 French A1 A2 B1 B2 핵심 1000",
+      "preview": ["bonjour", "maison", "voyage", "culture", "empreinte"],
+      "url": "https://ddoddocompany.github.io/voca-store/decks/store-delf-1000.json"
+    },
+    {
+      "id": "store-goethe-1000",
+      "name": "Goethe 대비 독일어 핵심 1,000선",
+      "desc": "Goethe A1-B2 생활·직장·사회 핵심 1,000단어와 관사(der/die/das)·예문",
+      "lang": "de-DE",
+      "priceType": "free",
+      "count": 1000,
+      "version": 1,
+      "keywords": "Goethe 괴테 독일어 독어 German A1 A2 B1 B2 핵심 1000",
+      "preview": ["hallo", "Arbeit", "Wohnung", "Erfahrung", "verzichten"],
+      "url": "https://ddoddocompany.github.io/voca-store/decks/store-goethe-1000.json"
+    },
+    {
+      "id": "store-vstep-1000",
+      "name": "VSTEP 대비 베트남어 핵심 1,000선",
+      "desc": "VSTEP·실생활·업무 베트남어 핵심 1,000단어와 북부 표준 발음·예문",
+      "lang": "vi-VN",
+      "priceType": "free",
+      "count": 1000,
+      "version": 1,
+      "keywords": "VSTEP 베트남어 Vietnamese 회화 비즈니스 핵심 1000",
+      "preview": ["xin chào", "gia đình", "công việc", "du lịch", "thương lượng"],
+      "url": "https://ddoddocompany.github.io/voca-store/decks/store-vstep-1000.json"
+    },
+    {
+      "id": "store-cils-1000",
+      "name": "CILS 대비 이탈리아어 핵심 1,000선",
+      "desc": "CILS A1-B2 생활·여행·예술·사회 핵심 1,000단어와 성별 표기·예문",
+      "lang": "it-IT",
+      "priceType": "free",
+      "count": 1000,
+      "version": 1,
+      "keywords": "CILS 이탈리아어 Italian A1 A2 B1 B2 핵심 1000",
+      "preview": ["buongiorno", "scuola", "salute", "cultura", "volontariato"],
+      "url": "https://ddoddocompany.github.io/voca-store/decks/store-cils-1000.json"
+    },
+    {
+      "id": "store-celpe-1000",
+      "name": "CELPE-Bras 대비 포르투갈어 핵심 1,000선",
+      "desc": "CELPE-Bras 브라질 포르투갈어 일상·경제·문화 핵심 1,000단어와 예문",
+      "lang": "pt-BR",
+      "priceType": "free",
+      "count": 1000,
+      "version": 1,
+      "keywords": "CELPE-Bras 포르투갈어 브라질 Portuguese 핵심 1000",
+      "preview": ["cumprimentar", "apartamento", "refeição", "saúde", "legislação"],
+      "url": "https://ddoddocompany.github.io/voca-store/decks/store-celpe-1000.json"
     }
   ]
 }
