@@ -11,14 +11,14 @@
 
 | 서비스 | 영문명 | 플랫폼 | 최신 버전 | 가격 | 광고 | 공식 링크 |
 |---|---|---|---|---|---|---|
-| 또또집 | DdoddoZip | Windows 10/11 64비트 | v1.6.3 | 무료 (MIT 오픈소스) | 없음 | https://github.com/dukdo2/DdoddoZip |
+| 또또집 | DdoddoZip | Windows 10/11 64비트 | v1.7.0 | 무료 (MIT 오픈소스) | 없음 | https://github.com/dukdo2/DdoddoZip |
 | 또또변환기 | DdoddoConvert | Windows 10/11 64비트 | v1.6.1 | 무료 (MIT 오픈소스) | 없음 | https://github.com/dukdo2/DdoddoConvert |
 | 또또PDF리더 | DdoddoPDF | Windows 10/11 64비트 | v1.0.0 | 무료 (MIT 오픈소스 · AI 요약 BYOK, Pro 준비 중) | 없음 | https://github.com/ddoddocompany/DdoddoPDF |
-| 또또캡처 | DdoddoCapture | Windows 10/11 64비트 | v1.3.0 | 무료 (MIT 오픈소스) | 없음 | https://github.com/dukdo2/DdoddoCapture |
+| 또또캡처 | DdoddoCapture | Windows 10/11 64비트 | v1.4.0 | 무료 (MIT 오픈소스) | 없음 | https://github.com/dukdo2/DdoddoCapture |
 | 또또하늘 | AirQuality | Android (Google Play) | 1.5 | 2,500원 (1회 구매) | 없음 | https://play.google.com/store/apps/details?id=com.ddoddo.haneul |
 | 또또토글 | DevModeToggle | Android (Google Play) | 1.2 | 2,500원 (1회 구매) | 없음 | https://play.google.com/store/apps/details?id=com.devmodetoggle.app |
 
-## 또또집 (DdoddoZip) v1.6.3
+## 또또집 (DdoddoZip) v1.7.0
 
 - 한 줄 소개: 광고 없는 가벼운 Windows 압축 프로그램. An ad-free, lightweight archive manager for Windows (free, MIT open source).
 - 지원 OS: Windows 10/11 64비트
@@ -28,7 +28,8 @@
   - ZIP·7Z·TAR 압축 생성, RAR·ISO·CAB 등 여러 형식 풀기
   - 예전 Windows(CP949)나 macOS에서 만든 ZIP의 한글 파일명 깨짐을 자동으로 보정
   - 탐색기 우클릭 메뉴 6종(압축하기, 여기에 풀기 등), 메뉴 켜기/끄기
-  - 압축을 풀기 전에 내부 검색과 미리보기
+  - 압축을 풀기 전에 내부 빠른 검색(`Ctrl+F`, 대소문자 무시·`*.pdf` 확장자 와일드카드·하위 폴더 평면 목록·선택 풀기)과 미리보기
+  - 여러 압축 파일·분할 묶음 일괄 풀기(분할 세트 중복 제거·파일별 폴더 생성·부분 실패 시 나머지 계속 진행 및 요약 안내)
   - AES-256 암호 압축, 무결성 검사
   - 분할 압축 생성(10MB·25MB·100MB·700MB·4GB 프리셋·직접 입력, .001·.002 생성) 및 `.001`·`.z01`+`.zip`·`.part1.rar`·`.rar`+`.r00` 분할 세트 열기·해제·누락 조각 번호 안내(5개 언어)
   - 확장자 아이콘 캐시 상한(128개) 및 미리보기/최소화 시 미사용 메모리 즉시 회수
@@ -81,14 +82,15 @@
 - 이런 사람에게: PDF·Word·마크다운 문서를 광고 없이 가볍게 보고 필기·AI 요약까지 쓰고 싶은 Windows 사용자.
 - 주의: 코드 서명 인증서가 없어 처음 실행할 때 SmartScreen 안내가 나올 수 있습니다. 마크다운은 보기 전용이며, 문구 덮어쓰기는 개인정보 삭제 용도로 사용하지 마세요.
 
-## 또또캡처 (DdoddoCapture) v1.3.0
+## 또또캡처 (DdoddoCapture) v1.4.0
 
-- 한 줄 소개: PrtSc 키 하나로 화면을 캡처하고 바로 복사·오프라인 글자 복사(OCR)·편집·화면 고정까지 끝내는 Windows 화면 캡처 프로그램. A free, lightweight Windows screenshot & offline OCR tool (MIT open source).
+- 한 줄 소개: PrtSc 키 하나로 화면을 캡처하고 바로 복사·오프라인 글자 복사(OCR)·무음 화면 녹화(MP4·GIF)·편집·화면 고정까지 끝내는 Windows 화면 캡처 프로그램. A free, lightweight Windows screenshot, silent MP4/GIF recorder, and offline OCR tool (MIT open source).
 - 지원 OS: Windows 10/11 64비트
 - 가격: 무료 (MIT 오픈소스)
 - 다운로드: https://github.com/dukdo2/DdoddoCapture/releases/latest
 - 핵심 기능:
-  - `PrtSc` 키로 자유 영역(사각형·자유형), 작업 표시줄·위젯·고정 창까지 포함하는 창 선택, 전체 화면, 현재 모니터를 빠르게 캡처하고 클립보드 복사
+  - `PrtSc` 키로 자유 영역(사각형·자유형), 작업 표시줄 위 플로팅 위젯·고정 창까지 포함하는 창 선택(겹친 창 마우스 휠·Tab 순환 선택), 전체 화면, 현재 모니터를 빠르게 캡처하고 클립보드 복사
+  - 간이 무음 화면 녹화(MP4·GIF): 외부 프로그램·코덱 설치 없이 Windows 내장 기능으로 영역 녹화, 녹화 중 빨간 점선 테두리·영상에 찍히지 않는 플로팅 미니 컨트롤 바(시간·일시정지·중지·취소) 제공 (1차 무음 녹화, 오디오 미포함)
   - 오프라인 화면 글자 복사(OCR): 서버 업로드 없이 Windows 내장 기능(`Windows.Media.Ocr`)으로 편집 창·보관함에서 `[텍스트 복사]`(`Ctrl+Shift+C`) 및 편집 창 `텍스트 선택(8)` 드래그 부분 복사 지원 (Windows 한국어/영어 언어 팩 필요)
   - 편집 도구 7종(화살표·사각형·형광펜·고속 모자이크·번호 배지 1,2,3·글자 라벨·자르기), 선 굵기 1-24px 자유 조절(`[`, `]` 키)·8색 팔레트·100단계 되돌리기(원본 유지)
   - 화면에 고정(핀): 캡처 이미지를 항상 위 창으로 띄워 이동·휠 크기·투명도 조절
